@@ -136,4 +136,51 @@ import MainLayout from '../../layouts/MainLayout.astro';
       </div>
     </div>
   </section>
+  <!-- Article Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Team Mom's Guide to Planning a Sports Banquet",
+    "description": "A step-by-step sports banquet planning guide written specifically for team moms. Packing lists, timeline templates, decoration shortcuts, and centerpiece ideas to save time and stress.",
+    "author": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "url": "https://sportsbanquetguide.com/blog/team-mom-guide/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://sportsbanquetguide.com/blog/team-mom-guide/"
+    }
+  }
+  </script>
+
+  <!-- Related Articles -->
+  <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+    <h3>📚 Related Articles</h3>
+    <div class="card-grid" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <h4>Printable Sports Banquet Checklist</h4>
+        <p>A one-page printable checklist to pair with your planning binder for stress-free execution.</p>
+        <a href="/blog/printable-banquet-checklist/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">📅</div>
+        <h4>8-Week Banquet Planning Timeline</h4>
+        <p>An extended week-by-week timeline that matches your 6-week countdown approach.</p>
+        <a href="/blog/banquet-timeline/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎨</div>
+        <h4>15 Easy & Affordable Banquet Decoration Ideas</h4>
+        <p>DIY and low-cost decoration ideas that help stretch your banquet budget further.</p>
+        <a href="/blog/decoration-ideas/" class="card-link">Read Article →</a>
+      </div>
+    </div>
+  </div>
 </MainLayout>

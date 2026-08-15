@@ -81,4 +81,51 @@ import MainLayout from '../../layouts/MainLayout.astro';
       </div>
     </div>
   </section>
+  <!-- Article Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "15 Easy & Affordable Banquet Decoration Ideas",
+    "description": "Budget-friendly decoration ideas for high school sports banquets. DIY centerpieces, table decor, banners, and photo displays that transform any venue on a budget.",
+    "author": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "url": "https://sportsbanquetguide.com/blog/decoration-ideas/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://sportsbanquetguide.com/blog/decoration-ideas/"
+    }
+  }
+  </script>
+
+  <!-- Related Articles -->
+  <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+    <h3>📚 Related Articles</h3>
+    <div class="card-grid" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="card-icon">💡</div>
+        <h4>10 Banquet Ideas Athletes Actually Love</h4>
+        <p>Creative themes and interactive elements that pair perfectly with your decoration setup.</p>
+        <a href="/blog/banquet-ideas-athletes-love/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">👩‍👧</div>
+        <h4>Team Mom's Guide to Planning a Banquet</h4>
+        <p>Budget-friendly decoration tips and tricks from experienced team moms.</p>
+        <a href="/blog/team-mom-guide/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">📅</div>
+        <h4>8-Week Banquet Planning Timeline</h4>
+        <p>Know exactly when to order centerpieces, linens, and decorations with this timeline.</p>
+        <a href="/blog/banquet-timeline/" class="card-link">Read Article →</a>
+      </div>
+    </div>
+  </div>
 </MainLayout>

@@ -1,0 +1,62 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0c1627"/>
+      <stop offset="50%" stop-color="#1a3055"/>
+      <stop offset="100%" stop-color="#0c1627"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8a820"/>
+      <stop offset="100%" stop-color="#c2860c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c41e3a"/>
+      <stop offset="100%" stop-color="#9e182e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- Subtle pattern overlay -->
+  <circle cx="100" cy="100" r="300" fill="rgba(194,134,12,0.04)"/>
+  <circle cx="900" cy="500" r="350" fill="rgba(196,30,58,0.03)"/>
+  <circle cx="600" cy="315" r="200" fill="rgba(232,168,32,0.025)"/>
+
+  <!-- Gold accent bar at top -->
+  <rect x="0" y="0" width="1200" height="4" fill="url(#gold)"/>
+
+  <!-- Decorative gold line -->
+  <line x1="100" y1="230" x2="1100" y2="230" stroke="url(#gold)" stroke-width="2" opacity="0.3"/>
+
+  <!-- Trophy emoji as large icon -->
+  <text x="100" y="170" font-size="64" opacity="0.15">🏆</text>
+
+  <!-- Main Title -->
+  <text x="100" y="280" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#ffffff" letter-spacing="-0.5">
+    Sports Banquet
+  </text>
+  <text x="100" y="340" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="#e8a820" letter-spacing="-0.5">
+    Planning Guide
+  </text>
+
+  <!-- Tagline -->
+  <text x="100" y="400" font-family="Arial, sans-serif" font-size="20" fill="#cbd5e1" letter-spacing="0.3">
+    Free guides &amp; resources for coaches, team moms, and teachers
+  </text>
+
+  <!-- Decorative elements -->
+  <circle cx="1100" cy="170" r="80" fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.15"/>
+  <circle cx="1100" cy="170" r="55" fill="none" stroke="url(#gold)" stroke-width="1" opacity="0.1"/>
+
+  <!-- Sports icons row -->
+  <text x="100" y="490" font-size="30">🏈  ⚽  🏀  ⚾  🏐  🏒  🏃  📣</text>
+
+  <!-- Bottom gold accent bar -->
+  <rect x="0" y="626" width="1200" height="4" fill="url(#gold)"/>
+
+  <!-- URL at bottom right -->
+  <text x="1040" y="590" font-family="monospace" font-size="14" fill="#64748b" text-anchor="end">
+    sportsbanquetguide.com
+  </text>
+</svg>

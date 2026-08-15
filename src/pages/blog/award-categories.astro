@@ -71,4 +71,51 @@ import MainLayout from '../../layouts/MainLayout.astro';
       </div>
     </div>
   </section>
+  <!-- Article Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "10 Award Categories Every Sports Banquet Should Include",
+    "description": "From MVP to the Unsung Hero — learn the 10 must-have award categories for high school sports banquets that make every athlete feel recognized.",
+    "author": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SportsBanquetGuide.com"
+    },
+    "url": "https://sportsbanquetguide.com/blog/award-categories/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://sportsbanquetguide.com/blog/award-categories/"
+    }
+  }
+  </script>
+
+  <!-- Related Articles -->
+  <div style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+    <h3>📚 Related Articles</h3>
+    <div class="card-grid" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="card-icon">😂</div>
+        <h4>50+ Funny Sports Banquet Award Categories</h4>
+        <p>Add some humor to your ceremony with player-voted funny awards that get the whole room laughing.</p>
+        <a href="/blog/funny-award-categories/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">💡</div>
+        <h4>10 Banquet Ideas Athletes Actually Love</h4>
+        <p>Creative formats like roast-and-toast and team-voted awards that make athletes excited for banquet night.</p>
+        <a href="/blog/banquet-ideas-athletes-love/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎤</div>
+        <h4>Coach's Speech Template & Tips</h4>
+        <p>A proven 4-part speech structure that sets up the awards ceremony perfectly.</p>
+        <a href="/blog/coach-speech/" class="card-link">Read Article →</a>
+      </div>
+    </div>
+  </div>
 </MainLayout>
