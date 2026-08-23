@@ -254,9 +254,10 @@ const { title, description } = Astro.props;
     }
     .page-header h1 {
       font-size: 2.4rem;
-      font-weight: 800;
+      font-weight: 700;
+      font-family: var(--font-display);
       margin-bottom: 0.75rem;
-      letter-spacing: -0.75px;
+      letter-spacing: 0.25px;
       position: relative;
       text-align: center;
     }
@@ -348,12 +349,13 @@ const { title, description } = Astro.props;
     section { padding: 4rem 0; }
     section > .container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
     section h2 {
-      font-size: 2rem;
-      font-weight: 800;
+      font-size: 1.9rem;
+      font-weight: 700;
+      font-family: var(--font-display);
       color: var(--primary);
       margin-bottom: 0.5rem;
       text-align: center;
-      letter-spacing: -0.75px;
+      letter-spacing: 0.25px;
     }
     section h2 .section-emoji { display: block; font-size: 1.6rem; margin-bottom: 0.5rem; }
     .section-title-underline {
@@ -405,9 +407,35 @@ const { title, description } = Astro.props;
     .card:hover .card-photo {
       transform: scale(1.03);
     }
-    .hero-photo {
+    .card-collage {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      height: 190px;
+      margin-bottom: 1.1rem;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+    }
+    .card-collage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+      display: block;
+      transition: transform 0.35s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .card:hover .card-collage img {
+      transform: scale(1.05);
+    }
+    .hero-photo-wrap {
+      position: relative;
       max-width: 860px;
       margin: 2.5rem auto 0;
+    }
+    .hero-photo {
+      max-width: 860px;
+      margin: 0 auto;
       border-radius: 18px;
       box-shadow: 0 24px 80px rgba(0,0,0,0.45);
       border: 1px solid rgba(255,255,255,0.15);
@@ -415,6 +443,81 @@ const { title, description } = Astro.props;
       width: 100%;
       height: auto;
       position: relative;
+    }
+    .hero-photo-badge {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      background: rgba(12,22,39,0.88);
+      backdrop-filter: blur(6px);
+      color: white;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.55rem 1.1rem;
+      border-radius: 50px;
+      border: 1px solid rgba(232,168,32,0.4);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+    .hero-photo-badge span { color: var(--gold-light); }
+    .trust-strip {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem 2.25rem;
+      margin-top: 1.75rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.55);
+    }
+    .trust-strip span { display: inline-flex; align-items: center; gap: 0.4rem; }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .step-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 1.75rem;
+      text-align: center;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .step-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-md); }
+    .step-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #d42a48);
+      color: white;
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 0.75rem;
+      box-shadow: 0 4px 14px rgba(196,30,58,0.3);
+    }
+    .step-icon { font-size: 1.9rem; margin-bottom: 0.75rem; }
+    .step-card h3 { font-size: 1.05rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; }
+    .step-card p { font-size: 0.9rem; color: var(--text-light); line-height: 1.6; }
+    .email-capture .micro {
+      font-size: 0.78rem;
+      opacity: 0.6;
+      margin-top: 0.9rem;
+      margin-bottom: 0;
+    }
+    @media (max-width: 768px) {
+      .steps-grid { grid-template-columns: 1fr; max-width: 420px; }
     }
     .card-grid {
       display: flex;

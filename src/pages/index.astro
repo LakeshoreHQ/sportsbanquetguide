@@ -26,7 +26,16 @@ import MainLayout from '../layouts/MainLayout.astro';
           <span class="label">Free</span>
         </div>
       </div>
-      <img src="/images/products/opt/soccer.jpg" alt="Custom 3D printed soccer ball centerpiece on a banquet table" class="hero-photo" width="860" height="573" loading="eager" />
+      <div class="hero-photo-wrap">
+        <img src="/images/products/opt/soccer.jpg" alt="Custom 3D printed soccer ball centerpiece on a banquet table" class="hero-photo" width="860" height="573" loading="eager" />
+        <span class="hero-photo-badge">🏆 <span>Custom 3D Printed</span> · Made to Order</span>
+      </div>
+      <div class="trust-strip">
+        <span>👩‍🏫 For Team Moms</span>
+        <span>🧑‍🏫 Coaches</span>
+        <span>🏫 Booster Clubs</span>
+        <span>🎓 Athletic Directors</span>
+      </div>
     </div>
   </section>
 
@@ -119,13 +128,52 @@ import MainLayout from '../layouts/MainLayout.astro';
           <a href="https://lakeshore-gift.myshopify.com/products/hockey-player-centerpiece-unique-jagged-edge-outline-3d-printed-sports-display-8" class="card-link" target="_blank">Browse Options →</a>
         </div>
         <div class="card">
-          <div class="card-icon">⚾</div>
+          <div class="card-collage">
+            <img src="/images/products/opt/volleyball.jpg" alt="Volleyball centerpiece" width="320" height="213" loading="lazy" />
+            <img src="/images/products/opt/track.jpg" alt="Track and field centerpiece" width="320" height="213" loading="lazy" />
+            <img src="/images/products/opt/cheer.jpg" alt="Cheerleading centerpiece" width="320" height="213" loading="lazy" />
+            <img src="/images/products/opt/hockey.jpg" alt="Hockey centerpiece" width="320" height="360" loading="lazy" />
+          </div>
           <h3>More Sports</h3>
           <p>Browse our full collection of custom centerpieces for every sport.</p>
           <a href="https://lakeshore-gift.myshopify.com/collections/all" class="card-link" target="_blank">Shop All Centerpieces →</a>
         </div>
       </div>
       <p style="text-align:center;margin-top:1.5rem;font-size:1.05rem;"><a href="https://www.etsy.com/shop/501PartyAvenue" target="_blank" class="card-link">Prefer Etsy? Shop our Etsy store — 501PartyAvenue →</a></p>
+    </div>
+  </section>
+
+  <div class="section-divider"><span>🛠️</span></div>
+
+  <!-- How It Works -->
+  <section class="section-guide-bg">
+    <div class="container">
+      <h2><span class="section-emoji">🖨️</span>How It Works</h2>
+      <div class="section-title-underline"></div>
+      <p class="section-subtitle">From your team's colors to the center of the table — three easy steps.</p>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <div class="step-icon">🎨</div>
+          <h3>Pick Your Sport & Colors</h3>
+          <p>Choose your sport, team colors, and personalization details right in the shop.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <div class="step-icon">🖨️</div>
+          <h3>We 3D Print It</h3>
+          <p>Every centerpiece is custom 3D printed to order and shipped ready to display.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <div class="step-icon">🎉</div>
+          <h3>Make the Table Yours</h3>
+          <p>Set it at the head table for your banquet, senior night, or graduation party.</p>
+        </div>
+      </div>
+      <div class="text-center mt-2">
+        <a href="https://lakeshore-gift.myshopify.com/collections/all" class="btn btn-primary" target="_blank">Shop Centerpieces →</a>
+      </div>
     </div>
   </section>
 
@@ -175,8 +223,6 @@ import MainLayout from '../layouts/MainLayout.astro';
     </div>
   </section>
 
-  <div class="section-divider"><span>🛠️</span></div>
-
   <!-- Free Tools -->
   <section>
     <div class="container">
@@ -223,6 +269,7 @@ import MainLayout from '../layouts/MainLayout.astro';
           <button type="submit" class="btn btn-primary">Send Me the Checklist</button>
           <p class="form-message" id="form-message" style="display:none;"></p>
         </form>
+        <p class="micro">🔒 No spam — just the checklist. Unsubscribe anytime.</p>
         <script>
           document.getElementById('email-form')?.addEventListener('submit', async (e) => {
             e.preventDefault();

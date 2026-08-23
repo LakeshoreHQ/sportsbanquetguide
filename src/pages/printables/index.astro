@@ -1,0 +1,101 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+<MainLayout title="Free Sports Banquet Printables — Checklists, Programs & Invitations | SportsBanquetGuide.com" description="Download free printable sports banquet checklists, program templates, and invitation wording. Ready-to-print PDFs for team moms, coaches, and banquet committees.">
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="/">Home</a> <span>/</span> <strong>Free Printables</strong>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Free Sports Banquet Printables</h1>
+      <p>Ready-to-print PDFs — no signup, no email required. Print, share, and check everything off.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="page-wrapper" style="max-width: 860px;">
+
+        <p class="lead">Every printable below is free to download, print, and share with your team. If they help you, pass the link along to another team mom or coach — that's the only "payment" we ask. 🏆</p>
+
+        <div class="printable-card">
+          <div class="printable-icon">📋</div>
+          <div class="printable-body">
+            <h3>The Complete Sports Banquet Checklist</h3>
+            <p>Every task from 8 weeks out to cleanup day — venue, food, awards, decorations, senior night, and more. Print two copies; cross-check the night before.</p>
+            <a href="/downloads/sports-banquet-checklist.pdf" class="btn btn-primary" download>⬇️ Download PDF</a>
+            <a href="/blog/printable-banquet-checklist/" class="text-link">Read the full article →</a>
+          </div>
+        </div>
+
+        <div class="printable-card">
+          <div class="printable-icon">📄</div>
+          <div class="printable-body">
+            <h3>Sports Banquet Program Template</h3>
+            <p>Cover page fill-in fields, welcome &amp; agenda, roster &amp; awards list, and a one-page run-of-show outline with time slots. Keepsake-ready.</p>
+            <a href="/downloads/sports-banquet-program-template.pdf" class="btn btn-primary" download>⬇️ Download PDF</a>
+            <a href="/blog/program-template/" class="text-link">Read the full article →</a>
+          </div>
+        </div>
+
+        <div class="printable-card">
+          <div class="printable-icon">✉️</div>
+          <div class="printable-body">
+            <h3>Sports Banquet Invitation Wording</h3>
+            <p>Formal, casual, funny, senior night, email &amp; text, and save-the-date wording — 20+ copy-and-paste examples. Fill in the brackets and send.</p>
+            <a href="/downloads/banquet-invitation-wording.pdf" class="btn btn-primary" download>⬇️ Download PDF</a>
+            <a href="/blog/invitation-wording/" class="text-link">Read the full article →</a>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin:2.5rem 0 1rem;">
+          <a href="/checklist/budget-calculator/" class="btn btn-gold">🧮 Try the Banquet Cost Calculator</a>
+          <a href="/checklist/" class="btn btn-secondary" style="color:var(--primary);border-color:var(--border);">📝 Full Planning Checklist</a>
+        </div>
+
+        <div class="product-note">
+          <p><strong>🏆 Finish the Tables:</strong> Custom 3D printed sports centerpieces from <a href="https://lakeshore-gift.myshopify.com/collections/all" target="_blank">Lakeshore Gift</a> — made in your team's colors, personalized, and a keepsake athletes take home. <a href="https://lakeshore-gift.myshopify.com/collections/all" target="_blank">Browse all sports centerpieces →</a></p>
+        </div>
+
+        <p style="font-size:0.85rem;color:var(--text-muted);text-align:center;">Tip: love these? Save them to Pinterest so they're easy to find next season — and share with your banquet committee.</p>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .printable-card {
+      display: flex;
+      gap: 1.5rem;
+      align-items: flex-start;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow 0.25s ease;
+    }
+    .printable-card:hover { box-shadow: var(--shadow-md); }
+    .printable-icon {
+      font-size: 2.2rem;
+      background: linear-gradient(135deg, rgba(194,134,12,0.1), rgba(232,168,32,0.2));
+      border-radius: 14px;
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .printable-body h3 { font-size: 1.15rem; font-weight: 700; color: var(--primary); margin-bottom: 0.5rem; text-align: left; }
+    .printable-body p { font-size: 0.92rem; color: var(--text-light); margin-bottom: 1rem; text-align: left; line-height: 1.7; }
+    .printable-body .text-link { display: inline-block; margin-left: 1rem; font-size: 0.9rem; font-weight: 600; }
+    @media (max-width: 640px) {
+      .printable-card { flex-direction: column; }
+      .printable-body .text-link { margin-left: 0; margin-top: 0.75rem; display: block; }
+    }
+  </style>
+</MainLayout>

@@ -1,0 +1,148 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+---
+<MainLayout title="Sports Banquet Cost Calculator — Interactive Budget Tool | SportsBanquetGuide.com" description="Estimate your sports banquet cost in seconds. Interactive calculator for venue, food, decorations, centerpieces, and awards — with per-person cost and printable summary.">
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="/">Home</a> <span>/</span> <a href="/checklist/">Checklist</a> <span>/</span> <strong>Budget Calculator</strong>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Sports Banquet Cost Calculator</h1>
+      <p>Adjust the numbers below — your total, per-person cost, and centerpiece budget update instantly.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="page-wrapper" style="max-width: 860px;">
+
+        <!-- Guest count -->
+        <div style="background:#fefcf6;border:1px solid #e0d5b0;border-radius:12px;padding:1.5rem 2rem;margin-bottom:2rem;">
+          <label for="guests" style="font-weight:700;color:var(--primary);font-size:1.05rem;">👥 Expected guests (including athletes &amp; families)</label>
+          <input type="number" id="guests" min="10" max="1000" step="5" value="75"
+            style="display:block;width:100%;margin-top:0.5rem;padding:0.75rem 1rem;border:2px solid var(--border);border-radius:8px;font-size:1.1rem;font-weight:600;color:var(--primary);">
+          <p id="table-count" style="margin:0.5rem 0 0;font-size:0.9rem;color:var(--text-light);"></p>
+        </div>
+
+        <h2 style="text-align:left;">1. Venue &amp; Space</h2>
+        <div class="calc-grid">
+          <div class="calc-item"><label>Banquet Hall Rental</label><input type="number" class="cat1" value="550" min="0" step="25"><span>avg $300–800</span></div>
+          <div class="calc-item"><label>Community Center</label><input type="number" class="cat1" value="0" min="0" step="25"><span>avg $100–400</span></div>
+          <div class="calc-item"><label>School Gym / Cafeteria</label><input type="number" class="cat1" value="0" min="0" step="25"><span>usually free</span></div>
+          <div class="calc-item"><label>Linens &amp; Tablecloths</label><input type="number" class="cat1" value="100" min="0" step="10"><span>avg $50–150</span></div>
+        </div>
+
+        <h2 style="text-align:left;">2. Catering &amp; Food</h2>
+        <div class="calc-grid">
+          <div class="calc-item"><label>Dinner per Person</label><input type="number" id="per-person" value="15" min="0" step="1"><span>avg $12–25 plated, $8–15 buffet</span></div>
+          <div class="calc-item"><label>Dessert / Cake</label><input type="number" class="cat2" value="65" min="0" step="5"><span>avg $30–100</span></div>
+          <div class="calc-item"><label>Drinks &amp; Beverages</label><input type="number" class="cat2" value="40" min="0" step="5"><span>avg $20–60</span></div>
+          <div class="calc-item"><label>Paper Goods (plates, cups, cutlery)</label><input type="number" class="cat2" value="22" min="0" step="2"><span>avg $15–30</span></div>
+        </div>
+
+        <h2 style="text-align:left;">3. Decorations &amp; Centerpieces</h2>
+        <div class="calc-grid">
+          <div class="calc-item"><label>Centerpieces per Table</label><input type="number" id="centerpiece" value="35" min="0" step="5"><span>avg $15–45 generic; $25–55 custom 3D printed</span></div>
+          <div class="calc-item"><label>Banners &amp; Wall Decor</label><input type="number" class="cat3" value="50" min="0" step="5"><span>avg $20–80</span></div>
+          <div class="calc-item"><label>Photo Backdrop &amp; Props</label><input type="number" class="cat3" value="50" min="0" step="5"><span>avg $25–75</span></div>
+          <div class="calc-item"><label>Table Signs / Name Tags</label><input type="number" class="cat3" value="15" min="0" step="5"><span>avg $10–30</span></div>
+        </div>
+
+        <h2 style="text-align:left;">4. Awards &amp; Recognition</h2>
+        <div class="calc-grid">
+          <div class="calc-item"><label>Trophies / Plaques</label><input type="number" id="trophies" value="20" min="0" step="5"><span>per award, avg $10–35</span></div>
+          <div class="calc-item"><label>Number of Trophies</label><input type="number" id="trophy-count" value="5" min="0" step="1"><span>how many you'll give</span></div>
+          <div class="calc-item"><label>Certificates / Printing</label><input type="number" class="cat4" value="27" min="0" step="3"><span>avg $15–40</span></div>
+          <div class="calc-item"><label>Senior Gifts (each)</label><input type="number" id="senior-gift" value="15" min="0" step="2"><span>avg $5–25 each</span></div>
+        </div>
+
+        <h2 style="text-align:left;">5. Media &amp; Misc</h2>
+        <div class="calc-grid">
+          <div class="calc-item"><label>Photography / Videography</label><input type="number" class="cat5" value="100" min="0" step="25"><span>avg $0–200</span></div>
+          <div class="calc-item"><label>Slideshow / AV</label><input type="number" class="cat5" value="25" min="0" step="5"><span>avg $0–50</span></div>
+          <div class="calc-item"><label>Invitations / Programs</label><input type="number" class="cat5" value="50" min="0" step="10"><span>avg $20–80</span></div>
+          <div class="calc-item"><label>Contingency</label><input type="number" id="contingency" value="10" min="0" step="1"><span>% of subtotal, try 10–15%</span></div>
+        </div>
+
+        <!-- Results -->
+        <div id="results" style="background:linear-gradient(135deg,#0c1627 0%,#13223d 50%,#1a3055 100%);color:white;border-radius:16px;padding:2rem;margin-top:2.5rem;">
+          <h3 style="color:var(--gold-light);margin:0 0 1rem;text-align:center;font-size:1.3rem;">💰 Your Estimate</h3>
+          <table style="width:100%;border-collapse:collapse;color:white;">
+            <tr><td style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);">Venue &amp; Space</td><td id="r1" style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);text-align:right;font-weight:600;">$0</td></tr>
+            <tr><td style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);">Catering &amp; Food</td><td id="r2" style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);text-align:right;font-weight:600;">$0</td></tr>
+            <tr><td style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);">Decorations &amp; Centerpieces</td><td id="r3" style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);text-align:right;font-weight:600;">$0</td></tr>
+            <tr><td style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);">Awards &amp; Recognition</td><td id="r4" style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);text-align:right;font-weight:600;">$0</td></tr>
+            <tr><td style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);">Media &amp; Misc</td><td id="r5" style="padding:0.4rem 0.5rem;border-bottom:1px solid rgba(255,255,255,0.1);text-align:right;font-weight:600;">$0</td></tr>
+            <tr style="font-size:1.25rem;"><td style="padding:0.75rem 0.5rem 0.25rem;font-weight:800;">GRAND TOTAL</td><td id="rtotal" style="padding:0.75rem 0.5rem 0.25rem;text-align:right;font-weight:800;color:var(--gold-light);font-size:1.5rem;">$0</td></tr>
+            <tr><td style="padding:0.25rem 0.5rem 0.5rem;color:rgba(255,255,255,0.75);font-size:0.95rem;">Per person (<span id="rpp-g">—</span> guests)</td><td id="rpp" style="padding:0.25rem 0.5rem 0.5rem;text-align:right;color:rgba(255,255,255,0.9);font-weight:600;">$0</td></tr>
+            <tr><td style="padding:0.25rem 0.5rem 0.75rem;color:rgba(255,255,255,0.75);font-size:0.95rem;">Tables × centerpieces</td><td id="rcp" style="padding:0.25rem 0.5rem 0.75rem;text-align:right;color:rgba(255,255,255,0.9);font-weight:600;">$0</td></tr>
+          </table>
+          <div style="text-align:center;margin-top:1.25rem;">
+            <button onclick="window.print()" class="btn btn-gold">🖨️ Print / Save Summary</button>
+          </div>
+        </div>
+
+        <div class="product-note" style="margin-top:2rem;">
+          <p><strong>🏆 Centerpiece Tip:</strong> Custom 3D printed sports centerpieces from <a href="https://lakeshore-gift.myshopify.com/collections/all" target="_blank">Lakeshore Gift</a> run $25–55 each and double as keepsakes athletes take home — something generic banquet supplies can't do. <a href="https://lakeshore-gift.myshopify.com/collections/all" target="_blank">Browse available designs →</a></p>
+        </div>
+
+        <p style="margin-top:2rem;"><a href="/checklist/" class="btn btn-primary">Back to Main Checklist →</a> <a href="/checklist/budget/" class="btn btn-gold">Printable Budget Worksheet →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .calc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin-bottom:1.5rem; }
+    .calc-item { background:#f8fafc; border:1px solid var(--border); border-radius:10px; padding:0.85rem 1rem; }
+    .calc-item label { display:block; font-size:0.85rem; font-weight:600; color:var(--primary); margin-bottom:0.35rem; }
+    .calc-item input { width:100%; padding:0.5rem 0.6rem; border:2px solid var(--border); border-radius:6px; font-size:1rem; font-weight:600; color:var(--primary); }
+    .calc-item input:focus { outline:none; border-color:var(--gold-light); }
+    .calc-item span { display:block; font-size:0.72rem; color:var(--text-muted); margin-top:0.3rem; }
+    @media print {
+      .site-header, .site-footer, .breadcrumbs, .btn, .product-note, .calc-grid input, .calc-grid span { display:none !important; }
+      .page-wrapper { box-shadow:none; margin:0; max-width:100%; }
+      .calc-item { background:none; border:none; padding:0.25rem 0; }
+      body { background:white; }
+    }
+  </style>
+
+  <script is:inline>
+    function money(n) { return '$' + Math.round(n).toLocaleString(); }
+    function recalc() {
+      var guests = Math.max(0, parseInt(document.getElementById('guests').value) || 0);
+      var tables = Math.max(1, Math.ceil(guests / 10));
+      document.getElementById('table-count').textContent = 'That\'s about ' + tables + ' tables of 10 — the centerpiece line below is based on this.';
+
+      function sum(cls) {
+        var els = document.querySelectorAll('.' + cls);
+        var t = 0;
+        for (var i = 0; i < els.length; i++) t += parseFloat(els[i].value) || 0;
+        return t;
+      }
+      var v1 = sum('cat1');
+      var food = (parseFloat(document.getElementById('per-person').value) || 0) * guests;
+      var v2 = food + sum('cat2');
+      var cpiece = (parseFloat(document.getElementById('centerpiece').value) || 0) * tables;
+      var v3 = cpiece + sum('cat3');
+      var v4 = (parseFloat(document.getElementById('trophies').value) || 0) * (parseInt(document.getElementById('trophy-count').value) || 0) + sum('cat4') + (parseFloat(document.getElementById('senior-gift').value) || 0) * Math.min(guests, 20);
+      var v5 = sum('cat5');
+      var sub = v1 + v2 + v3 + v4 + v5;
+      var total = sub * (1 + ((parseFloat(document.getElementById('contingency').value) || 0) / 100));
+
+      document.getElementById('r1').textContent = money(v1);
+      document.getElementById('r2').textContent = money(v2);
+      document.getElementById('r3').textContent = money(v3);
+      document.getElementById('r4').textContent = money(v4);
+      document.getElementById('r5').textContent = money(v5);
+      document.getElementById('rtotal').textContent = money(total);
+      document.getElementById('rpp').textContent = guests > 0 ? money(total / guests) : '$0';
+      document.getElementById('rpp-g').textContent = guests;
+      document.getElementById('rcp').textContent = money(cpiece) + ' (' + tables + ' tables)';
+    }
+    document.addEventListener('input', recalc);
+    document.addEventListener('DOMContentLoaded', recalc);
+  </script>
+</MainLayout>
