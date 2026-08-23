@@ -42,7 +42,7 @@ const { title, description } = Astro.props;
     "description": "Free expert guides, checklists, and decoration ideas for high school sports banquets, senior nights, athletic award ceremonies, and graduation celebrations — built for team moms, teachers, and coaches."
   })} />
 
-  <style>
+  <style is:global>
     /* === RESET & BASE === */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
@@ -106,14 +106,14 @@ const { title, description } = Astro.props;
       top: 0;
       z-index: 100;
     }
-    .site-header .top-bar {
+    .top-bar {
       background: var(--primary);
       color: rgba(255,255,255,0.7);
       font-size: 0.75rem;
       padding: 0.4rem 0;
       text-align: center;
     }
-    .site-header .top-bar a { color: var(--gold-light); }
+    .top-bar a { color: var(--gold-light); }
     .nav-inner {
       display: flex;
       align-items: center;
@@ -143,7 +143,6 @@ const { title, description } = Astro.props;
     .nav-links a.cta-nav:hover { background: var(--accent-hover); }
     .mobile-menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; padding: 0.25rem; }
 
-    /* === HERO === */
     /* === HERO === */
     .hero {
       background: linear-gradient(135deg, #0c1627 0%, #13223d 50%, #1a3055 100%);
@@ -226,7 +225,6 @@ const { title, description } = Astro.props;
     .hero-strip-item .num { font-size: 1.65rem; font-weight: 800; display: block; line-height: 1.1; color: var(--gold-light); }
     .hero-strip-item .label { font-size: 0.75rem; opacity: 0.65; text-transform: uppercase; letter-spacing: 1px; }
 
-    /* === PAGE HEADER (interior pages) === */
     /* === PAGE HEADER (interior pages) === */
     .page-header {
       background: linear-gradient(135deg, #0c1627 0%, #13223d 50%, #1a3055 100%);
@@ -394,6 +392,30 @@ const { title, description } = Astro.props;
     }
 
     /* === CARDS === */
+    .card-photo {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 1.1rem;
+      display: block;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      transition: transform 0.35s cubic-bezier(0.2, 0, 0, 1);
+    }
+    .card:hover .card-photo {
+      transform: scale(1.03);
+    }
+    .hero-photo {
+      max-width: 860px;
+      margin: 2.5rem auto 0;
+      border-radius: 18px;
+      box-shadow: 0 24px 80px rgba(0,0,0,0.45);
+      border: 1px solid rgba(255,255,255,0.15);
+      display: block;
+      width: 100%;
+      height: auto;
+      position: relative;
+    }
     .card-grid {
       display: flex;
       flex-wrap: wrap;
@@ -541,7 +563,6 @@ const { title, description } = Astro.props;
     .feature-card p { font-size: 0.85rem; color: var(--text-light); line-height: 1.55; }
 
     /* === BUTTONS === */
-    /* === BUTTONS === */
     .btn {
       display: inline-block;
       font-weight: 600;
@@ -612,7 +633,6 @@ const { title, description } = Astro.props;
     }
 
     /* === EMAIL CAPTURE === */
-    /* === EMAIL CAPTURE === */
     .email-capture {
       background: linear-gradient(135deg, #0c1627 0%, #162a4a 50%, #1a3055 100%);
       color: white;
@@ -674,7 +694,6 @@ const { title, description } = Astro.props;
     .table-wrap td { padding: 0.75rem 1rem; border-top: 1px solid var(--border); font-size: 0.95rem; }
     .table-wrap tr:nth-child(even) td { background: #f8fafc; }
 
-    /* === PRODUCT NOTE === */
     /* === PRODUCT NOTE === */
     .product-note {
       background: linear-gradient(135deg, #fefcf6 0%, #faf5e8 100%);
@@ -871,6 +890,7 @@ const { title, description } = Astro.props;
         <a href="/graduation-party/">Graduation</a>
         <a href="/award-ceremony/">Awards</a>
         <a href="/decorations/">Decorations</a>
+        <a href="/printables/">Free Printables</a>
         <a href="/blog/">Blog</a>
         <a href="/faq/">FAQ</a>
         <a href="/contact/">Contact</a>
@@ -908,6 +928,8 @@ const { title, description } = Astro.props;
           <a href="/award-ceremony/">Award Ceremonies</a>
           <a href="/decorations/">Decoration Ideas</a>
           <a href="/checklist/">Planning Checklist</a>
+          <a href="/checklist/budget-calculator/">Budget Calculator</a>
+          <a href="/printables/">Free Printables</a>
         </div>
         <div>
           <h4>Sports</h4>
