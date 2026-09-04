@@ -1,0 +1,22 @@
+# Blog Idea Bank - SportsBanquetGuide.com
+
+Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then mark it used with the date. When all are used, invent fresh ones. Check `src/pages/blog/` first to confirm a topic isn't already covered by an existing post.
+
+- [x] Sports banquet menu ideas - food athletes and parents actually eat - published 2026-09-03
+- [ ] How to choose the perfect banquet venue (questions to ask before you book)
+- [ ] Banquet seating chart strategy - who sits where and why it matters
+- [ ] The end-of-season slideshow - photos, music, and the moments to capture
+- [ ] Sports banquet themes beyond the basic banquet hall
+- [ ] Emcee script and hosting tips for a sports banquet
+- [ ] Senior gifts that teams can actually afford
+- [ ] How to fund a banquet on a booster-club budget
+- [ ] Banquet thank-you notes - coaches, volunteers, and sponsors
+- [ ] The sports banquet playlist - music for dinner, awards, and dancing
+- [ ] Banquet raffles and silent auctions that raise real money
+- [ ] Dietary restrictions at team banquets - a host's cheat sheet
+- [ ] What to wear to a sports banquet (athletes and parents)
+- [ ] First-time banquet committee? 10 mistakes to avoid
+- [ ] Sports banquet photo booth ideas - backdrops and props by sport
+- [ ] Keepsake table favors - what athletes actually take home
+- [ ] End-of-season recognition beyond trophies (cheap ideas that land)
+- [ ] Virtual and hybrid banquets - the playbook for teams that can't gather
