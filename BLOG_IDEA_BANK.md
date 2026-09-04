@@ -3,7 +3,7 @@
 Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then mark it used with the date. When all are used, invent fresh ones. Check `src/pages/blog/` first to confirm a topic isn't already covered by an existing post.
 
 - [x] Sports banquet menu ideas - food athletes and parents actually eat - published 2026-09-03
-- [ ] How to choose the perfect banquet venue (questions to ask before you book)
+- [x] How to choose the perfect banquet venue (questions to ask before you book) - published 2026-09-04
 - [ ] Banquet seating chart strategy - who sits where and why it matters
 - [ ] The end-of-season slideshow - photos, music, and the moments to capture
 - [ ] Sports banquet themes beyond the basic banquet hall
