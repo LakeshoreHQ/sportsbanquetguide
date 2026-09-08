@@ -7,7 +7,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Banquet seating chart strategy - who sits where and why it matters - published 2026-09-05
 - [x] The end-of-season slideshow - photos, music, and the moments to capture - published 2026-09-06
 - [x] Sports banquet themes beyond the basic banquet hall - published 2026-09-07
-- [ ] Emcee script and hosting tips for a sports banquet
+- [x] Emcee script and hosting tips for a sports banquet - published 2026-09-08
 - [ ] Senior gifts that teams can actually afford
 - [ ] How to fund a banquet on a booster-club budget
 - [ ] Banquet thank-you notes - coaches, volunteers, and sponsors
