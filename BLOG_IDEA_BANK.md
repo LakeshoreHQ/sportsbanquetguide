@@ -9,7 +9,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Sports banquet themes beyond the basic banquet hall - published 2026-09-07
 - [x] Emcee script and hosting tips for a sports banquet - published 2026-09-08
 - [x] Senior gifts that teams can actually afford - published 2026-09-09
-- [ ] How to fund a banquet on a booster-club budget
+- [x] How to fund a banquet on a booster-club budget - published 2026-09-10
 - [ ] Banquet thank-you notes - coaches, volunteers, and sponsors
 - [ ] The sports banquet playlist - music for dinner, awards, and dancing
 - [ ] Banquet raffles and silent auctions that raise real money
