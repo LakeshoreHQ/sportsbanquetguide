@@ -1,4 +1,11 @@
-name = "sportsbanquetguide"
+﻿name = "sportsbanquetguide"
 compatibility_date = "2026-08-15"
 pages_build_output_dir = "./dist"
 not_found_handling = "404-page"
+
+[[kv_namespaces]]
+binding = "ANALYTICS"
+id = "9da57c0e2b714d56a3c86ce921770879"
+
+[vars]
+ADMIN_TOKEN = "Io2V8nUai4ekvPOQ5mwqAZ3sTx70Dyrj"

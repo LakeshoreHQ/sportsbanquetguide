@@ -1060,6 +1060,31 @@ const { title, description } = Astro.props;
       </div>
     </div>
   </footer>
+
+  <!-- First-party, cookie-free page tracking (POST /api/track) -->
+  <script is:inline>
+    (function () {
+      try {
+        if (navigator.webdriver) return;
+        var sid = sessionStorage.getItem('sid');
+        if (!sid) {
+          sid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+          sessionStorage.setItem('sid', sid);
+        }
+        var body = JSON.stringify({
+          p: location.pathname,
+          r: document.referrer || '',
+          s: sid,
+          w: window.innerWidth || 0
+        });
+        if (navigator.sendBeacon) {
+          navigator.sendBeacon('/api/track', new Blob([body], { type: 'application/json' }));
+        } else {
+          fetch('/api/track', { method: 'POST', body: body, headers: { 'content-type': 'application/json' }, keepalive: true });
+        }
+      } catch (e) {}
+    })();
+  </script>
 </body>
 </html>
 
