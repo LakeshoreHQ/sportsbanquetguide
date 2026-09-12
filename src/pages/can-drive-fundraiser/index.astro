@@ -1,0 +1,258 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import { canDriveStates, cansFor } from '../../data/can-drive-states';
+
+const hubSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Which states pay a deposit on cans and bottles?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ten states run bottle deposit programs: Michigan, Oregon, Connecticut, California, New York, Maine, Massachusetts, Vermont, Iowa, and Hawaii. Michigan, Oregon, and Connecticut pay 10 cents per container; the rest pay 5 cents, with Maine and Vermont paying up to 15 cents on wine and liquor bottles.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How much can a team raise with a can drive?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'It depends entirely on your deposit rate. At 10 cents per container, 5,000 containers raises $500. At 5 cents, you need 10,000 containers for the same $500. A large trash bag holds 200 to 300 containers, so a weekend drive that fills a garage with bags is realistically a $300 to $800 fundraiser.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can you collect cans from a different state and redeem them?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No. Bottle deposits belong to the state where the container was purchased. Redeeming out-of-state containers is deposit fraud, and states such as Connecticut have been actively cracking down on cross-border returns. A local, in-state drive avoids the problem entirely.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do you need a permit or nonprofit status to run a can drive?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'For a standard neighborhood can drive where a team collects and redeems containers, no permit is typically required. Some states, including Oregon through BottleDrop Give, let you route redemption funds directly to a school or nonprofit account, which creates a clean paper trail for booster clubs and PTAs.',
+      },
+    },
+  ],
+};
+
+const states = [...canDriveStates].sort((a, b) => b.depositCents - a.depositCents);
+const tenCentStates = states.filter((s) => s.depositCents === 10);
+---
+<MainLayout
+  title="Can Drive Fundraiser: The Complete State-by-State Guide"
+  description="Only 10 US states pay a deposit on cans and bottles. Here is every bottle-bill state, what each one pays, where to redeem, and how a team turns one weekend into a $500+ fundraiser."
+>
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="/">Home</a> <span>/</span> <strong>Can Drive Fundraiser</strong>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Can Drive Fundraiser: The State-by-State Guide</h1>
+      <p>Only ten states pay you for the container. Here's what each one pays, where to redeem, and how a team turns one weekend into real money.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="page-wrapper">
+        <p class="lead">
+          A can drive is the rare fundraiser that costs nothing to run, asks nobody for cash, and pays out the same
+          weekend. But it only works in a bottle-bill state — and the difference between a $150 drive and an $800 drive
+          is almost entirely the state you live in.
+        </p>
+
+        <p>
+          Ten states (plus Guam) charge a refundable deposit when you buy a beverage. Return the empty container and you
+          get that nickel or dime back. Everywhere else, a can is worth nothing at the counter, no matter how many you
+          collect. So before your team prints a single flyer, check your state's deposit rate — it decides your math,
+          your scale, and your fundraising goal.
+        </p>
+
+        <h2>Every Bottle-Bill State at a Glance</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>State</th>
+                <th>Deposit</th>
+                <th>Containers Covered</th>
+                <th>Return Rate</th>
+              </tr>
+            </thead>
+            <tbody>
+              {states.map((s) => (
+                <tr>
+                  <td><a href={`/can-drive-fundraiser/${s.slug}/`}><strong>{s.name}</strong></a></td>
+                  <td>{s.depositLabel}</td>
+                  <td>{s.containers}</td>
+                  <td>{s.returnRate}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-sm text-muted" style="margin-top:0.75rem;">
+          Deposit rates and container lists current as of 2026. Bottle bills change — Michigan, Oregon and Connecticut
+          pay the most; Maine and Vermont pay up to 15¢ on wine and liquor.
+        </p>
+
+        <h2>The Math That Decides Your Fundraiser</h2>
+        <p>
+          This is the single number your team should look at before committing to a can drive. It is not how many
+          containers you can collect — it is how much each one is worth.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Deposit Rate</th>
+                <th>Containers for $100</th>
+                <th>Containers for $500</th>
+                <th>Containers for $1,000</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>10¢</strong> (MI, OR, CT)</td>
+                <td>{cansFor(10, 100).toLocaleString()}</td>
+                <td>{cansFor(10, 500).toLocaleString()}</td>
+                <td>{cansFor(10, 1000).toLocaleString()}</td>
+              </tr>
+              <tr>
+                <td><strong>5¢</strong> (CA, NY, ME, MA, VT, IA, HI)</td>
+                <td>{cansFor(5, 100).toLocaleString()}</td>
+                <td>{cansFor(5, 500).toLocaleString()}</td>
+                <td>{cansFor(5, 1000).toLocaleString()}</td>
+              </tr>
+              <tr>
+                <td><strong>15¢</strong> (wine &amp; liquor — ME, VT)</td>
+                <td>{cansFor(15, 100).toLocaleString()}</td>
+                <td>{cansFor(15, 500).toLocaleString()}</td>
+                <td>{cansFor(15, 1000).toLocaleString()}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          To make that concrete: a typical grocery bag holds 30–40 containers, and a large trash bag holds 200–300. In a
+          10¢ state, one full bag of cans is worth $20–30. Four full bags covers a pizza party. Forty covers a banquet.
+        </p>
+
+        <h2>Why Michigan, Oregon and Connecticut Are the Best Can-Drive States</h2>
+        <p>
+          Three states pay double what everyone else pays, which means your team needs half the containers for the same
+          money. {tenCentStates.map((s) => s.name).join(', ')} all pay 10¢ per container — and 1,000 cans is $100.
+        </p>
+        <ul>
+          <li><strong>Michigan</strong> — the highest flat rate in the country, on every beer and soda container, with a 93% historical return rate. No state account, no bag tags: retailer reverse vending and independent redemption centers pay out immediately.</li>
+          <li><strong>Oregon</strong> — 10¢ on the widest container list in the country (water, juice, coffee, tea, kombucha) and an 87% return rate. BottleDrop means you bag at home and never count a container by hand.</li>
+          <li><strong>Connecticut</strong> — doubled to 10¢ in January 2024 and expanded the container list at the same time, but still redeems only about half its containers. That gap is your fundraiser.</li>
+        </ul>
+        <p>
+          If your state pays 5¢, the drive still works — it just takes volume instead of value. New York, Massachusetts
+          and Iowa all redeem well under 70% of their containers, which means most of the deposits are still sitting
+          unclaimed in garages.
+        </p>
+
+        <h2>How a Weekend Can Drive Actually Works</h2>
+        <p>
+          The reason a can drive beats a catalog sale is that nobody has to buy anything, nobody has to sell anything,
+          and the donors are giving away something they were never going to redeem anyway. The mechanics fit in a
+          weekend:
+        </p>
+        <ul>
+          <li><strong>Friday evening — the ask.</strong> Each car takes a few streets. A team drops a collection bag with a short note at each house: who you are, what the money funds, and when you'll be back. You are not knocking, not pitching, not catching anyone mid-dinner.</li>
+          <li><strong>Saturday morning — the collect.</strong> Same cars, same streets, one hour. The bags are on the porches, stuffed, because families filled them overnight on their own schedule.</li>
+          <li><strong>Saturday midday — the count.</strong> Sort by container type and by size where it matters (California pays double on 24 oz and up), log the haul per car, and keep the load together for a single redemption trip.</li>
+          <li><strong>Saturday afternoon — the redemption.</strong> One trip to the redemption center or reverse vending machines, with the counted haul already sorted. Cash or account credit the same day.</li>
+        </ul>
+        <p>
+          Total hands-on time is roughly three hours across the team, spread over two days. The heaviest labour is the
+          sort, and the thing that makes or breaks the drive is the note that goes out Friday — it has to explain the
+          whole thing in three lines, because that note does all the asking.
+        </p>
+
+        <div class="product-note">
+          <h3>Run it as a system, not a scramble</h3>
+          <p>
+            The <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank"><strong>Weekend Can Drive Kit</strong></a>
+            is the printable version of everything above: the door-hanger note that does the asking (4-up, with your team
+            name fillable right in the PDF), the route planning sheet, the car route log, the sorting and totals sheet,
+            a one-page checklist, and the thank-you door cards that lock in next season's haul. Print it, fill in your
+            team name, and run the weekend. <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank">See what's included →</a>
+          </p>
+        </div>
+
+        <h2>Pick Your State</h2>
+        <p>Each guide covers the deposit math, exactly where to redeem, and how teams run the drive locally.</p>
+        <div class="card-grid" style="margin-top:1.5rem;">
+          {states.map((s) => (
+            <div class="card">
+              <div class="card-icon">🥫</div>
+              <h3>{s.name}</h3>
+              <p>{s.depositLabel} per container — {s.containers.toLowerCase()}.</p>
+              <a href={`/can-drive-fundraiser/${s.slug}/`} class="card-link">Can Drive Guide →</a>
+            </div>
+          ))}
+        </div>
+
+        <h2>Can Drive FAQ</h2>
+        <div class="faq-item">
+          <h3>Which states pay a deposit on cans and bottles?</h3>
+          <p>Ten states run bottle deposit programs: Michigan, Oregon, Connecticut, California, New York, Maine, Massachusetts, Vermont, Iowa, and Hawaii. Michigan, Oregon, and Connecticut pay 10¢ per container; the rest pay 5¢, with Maine and Vermont paying up to 15¢ on wine and liquor bottles.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How much can a team raise with a can drive?</h3>
+          <p>It depends entirely on your deposit rate. At 10¢ per container, 5,000 containers raises $500. At 5¢ you need 10,000 containers for the same $500. A large trash bag holds 200–300 containers, so a weekend that fills a garage with bags is realistically a $300–$800 fundraiser.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can you collect cans from a different state and redeem them?</h3>
+          <p>No. Deposits belong to the state where the container was purchased — redeeming out-of-state containers is deposit fraud, and states like Connecticut have been actively cracking down on cross-border returns. A local, in-state drive avoids the problem entirely.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you need a permit to run a can drive?</h3>
+          <p>For a standard neighborhood drive where the team collects and redeems containers, no permit is typically required. Some states, including Oregon through BottleDrop Give, let you route redemption funds directly to a school or nonprofit account — which gives booster clubs and PTAs a clean paper trail.</p>
+        </div>
+
+        <p class="mt-2">
+          <a href="/blog/funding-a-banquet-booster-club-budget/" class="btn btn-primary">More Fundraising Ideas →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(hubSchema)} />
+
+  <div class="container" style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+    <h3>Related Guides</h3>
+    <div class="card-grid" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h4>How to Fund a Banquet on a Booster-Club Budget</h4>
+        <p>Ticket math, ten fundraisers that work, sponsor tiers, and the cost cuts that don't ruin the night.</p>
+        <a href="/blog/funding-a-banquet-booster-club-budget/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏆</div>
+        <h4>Senior Gifts That Teams Can Actually Afford</h4>
+        <p>What seniors actually keep, and group gift ideas that fit a real team budget.</p>
+        <a href="/blog/senior-gifts-teams-can-afford/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">✅</div>
+        <h4>Free Printable Banquet Checklist</h4>
+        <p>A week-by-week planning checklist for team moms, coaches and booster clubs.</p>
+        <a href="/checklist/" class="card-link">Get the Checklist →</a>
+      </div>
+    </div>
+  </div>
+</MainLayout>

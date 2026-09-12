@@ -1,0 +1,216 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import { canDriveStates, cansFor } from '../../data/can-drive-states';
+
+export function getStaticPaths() {
+  return canDriveStates.map((state) => ({
+    params: { state: state.slug },
+    props: { state },
+  }));
+}
+
+const { state: s } = Astro.props;
+const others = canDriveStates.filter((x) => x.slug !== s.slug);
+const bagValue = ((250 * s.depositCents) / 100).toFixed(0);
+
+const faq = [
+  {
+    q: `How much is a can worth in ${s.name}?`,
+    a: `${s.name} pays ${s.depositLabel} per container on ${s.containers.toLowerCase()}. That means ${cansFor(s.depositCents, 100).toLocaleString()} containers to raise $100 — and about $${bagValue} in a single large trash bag.`,
+  },
+  {
+    q: `Where do you redeem cans in ${s.name}?`,
+    a: s.programBlurb,
+  },
+  {
+    q: `Can a sports team run a can drive in ${s.name}?`,
+    a: `Yes. Neighborhood can drives are a long-standing fundraiser for booster clubs, youth leagues and school teams in ${s.name}. The team collects containers from local households and redeems them — no product to sell and no cash asked of families.`,
+  },
+  {
+    q: `Do the cans have to be bought in ${s.name}?`,
+    a: `Yes. Bottle deposits belong to the state where the container was purchased, and redeeming out-of-state containers is deposit fraud. Keep the drive local and in-state and you avoid the problem entirely.`,
+  },
+];
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: s.headline,
+      description: s.metaDescription,
+      author: { '@type': 'Organization', name: 'SportsBanquetGuide.com' },
+      publisher: { '@type': 'Organization', name: 'SportsBanquetGuide.com' },
+      url: `https://sportsbanquetguide.com/can-drive-fundraiser/${s.slug}/`,
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': `https://sportsbanquetguide.com/can-drive-fundraiser/${s.slug}/`,
+      },
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    },
+  ],
+};
+---
+<MainLayout title={s.metaTitle} description={s.metaDescription}>
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="/">Home</a> <span>/</span> <a href="/can-drive-fundraiser/">Can Drive Fundraiser</a> <span>/</span>
+      <strong>{s.name}</strong>
+    </div>
+  </div>
+
+  <section class="page-header">
+    <div class="container">
+      <h1>Can Drive Fundraiser in {s.name}</h1>
+      <p>{s.depositLabel} per container · {s.containers} · {s.returnRate.replace(/ —.*$/, '')} redemption</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="page-wrapper">
+        <p class="lead">{s.whyItWorks}</p>
+
+        <h2>The Math in {s.name}</h2>
+        <p>
+          Every can-drive decision comes down to one number: what {s.name} pays you per container. At {s.depositLabel},
+          here is exactly what your team has to collect.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Goal</th>
+                <th>Containers Needed</th>
+                <th>Large Trash Bags (≈250 each)</th>
+              </tr>
+            </thead>
+            <tbody>
+              {[100, 250, 500, 1000].map((goal) => (
+                <tr>
+                  <td><strong>${goal.toLocaleString()}</strong></td>
+                  <td>{cansFor(s.depositCents, goal).toLocaleString()}</td>
+                  <td>{Math.round(cansFor(s.depositCents, goal) / 250).toLocaleString()}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><strong>A grocery bag</strong> (30–40 containers) is worth about ${((35 * s.depositCents) / 100).toFixed(2)}.</li>
+          <li><strong>A large trash bag</strong> (about 250 containers) is worth roughly <strong>${bagValue}</strong>.</li>
+          <li><strong>A full garage</strong> — 40 large bags — is around <strong>${((10000 * s.depositCents) / 100).toFixed(0)}</strong>, which is how a single weekend reaches banquet money.</li>
+        </ul>
+        <p>
+          Set the goal before you print a single note. A team targeting $500 knows it needs
+          {cansFor(s.depositCents, 500).toLocaleString()} containers — and can divide that across cars, streets and
+          hours instead of hoping.
+        </p>
+
+        <h2>Where to Redeem in {s.name}</h2>
+        <p><strong>{s.programName}</strong> — {s.programBlurb}</p>
+        <ul>
+          {s.redemption.map((r) => (
+            <li>{r}</li>
+          ))}
+        </ul>
+
+        <h2>Why {s.name} Teams Run Can Drives</h2>
+        <p>{s.teamNote}</p>
+        <p>
+          The appeal is the same everywhere in {s.name}: nothing to sell, nothing to buy, no cash asked from families.
+          Donors hand over containers they already paid a deposit on and were probably never going to redeem — and the
+          team gets paid for the trip.
+        </p>
+
+        <h2>The Weekend Plan</h2>
+        <p>Three hours of team time, spread across two days:</p>
+        <ul>
+          <li><strong>Friday evening — the ask.</strong> Each car takes a handful of streets and drops a collection bag with a three-line note at each house: who you are, what the money funds, and when you'll be back. No knocking, no selling, no interrupting dinner.</li>
+          <li><strong>Saturday morning — the collect.</strong> Same cars, same streets, about an hour. The bags are on the porches, filled overnight on the family's own schedule.</li>
+          <li><strong>Saturday midday — the sort and count.</strong> Separate by container type, log each car's haul on the totals sheet, and pull out anything worth more before you redeem.</li>
+          <li><strong>Saturday afternoon — the redemption.</strong> One trip with the sorted load. In {s.name}, that means {s.programName.split(' (')[0]} at {s.depositLabel} per container.</li>
+        </ul>
+        <p>
+          The one step teams skip and shouldn't: the totals sheet. Logging each car's count gives you a real number for
+          next season's goal, and it's what turns a one-off drive into a fundraiser your club schedules every year.
+        </p>
+
+        <h2>What to Watch Out For in {s.name}</h2>
+        <ul>
+          <li><strong>In-state containers only.</strong> Deposits belong to the state where the beverage was bought. Loading a truck from across the border is deposit fraud — and states are increasingly checking.</li>
+          <li><strong>Know what's not covered.</strong> {s.containers} carry a deposit; anything outside that list counts as zero. Keep non-covered containers out of the load so your count stays clean.</li>
+          <li><strong>Redemption caps.</strong> Many retailers limit how many containers one person can return in a day. That's why a bulk load goes to a redemption center rather than the corner store.</li>
+          <li><strong>Sort before you go.</strong> In {s.name} the containers worth the most are the ones people forget to set aside — {s.depositCents === 10 ? 'every container pays 10¢, so type matters less than volume' : 'wine and liquor bottles pay up to 15¢ in some states, and larger containers pay double in California'}.</li>
+        </ul>
+
+        <div class="product-note">
+          <h3>Run the {s.name} Drive as a System</h3>
+          <p>
+            The <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank"><strong>Weekend Can Drive Kit</strong></a>
+            gives you the printable pieces — the door-hanger note that does all the asking, route planning and car log
+            sheets, the sorting and totals sheet, a weekend checklist, and the thank-you door cards. Print the pages,
+            add your team name, and run the drive. <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank">See the kit →</a>
+          </p>
+        </div>
+
+        <h2>{s.name} Can Drive FAQ</h2>
+        {faq.map((f) => (
+          <div class="faq-item">
+            <h3>{f.q}</h3>
+            <p>{f.a}</p>
+          </div>
+        ))}
+
+        <h2>Other Bottle-Bill States</h2>
+        <div class="card-grid" style="margin-top:1.5rem;">
+          {others.map((o) => (
+            <div class="card">
+              <div class="card-icon">🥫</div>
+              <h3>{o.name}</h3>
+              <p>{o.depositLabel} per container</p>
+              <a href={`/can-drive-fundraiser/${o.slug}/`} class="card-link">Can Drive Guide →</a>
+            </div>
+          ))}
+        </div>
+
+        <p class="mt-2">
+          <a href="/can-drive-fundraiser/" class="btn btn-primary">Back to All 10 States →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+
+  <div class="container" style="margin-top:3rem;padding-top:2rem;border-top:1px solid var(--border);">
+    <h3>Related Guides</h3>
+    <div class="card-grid" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="card-icon">💰</div>
+        <h4>How to Fund a Banquet on a Booster-Club Budget</h4>
+        <p>Ticket math, ten fundraisers that work, and sponsor tiers that pay for the night.</p>
+        <a href="/blog/funding-a-banquet-booster-club-budget/" class="card-link">Read Article →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">✅</div>
+        <h4>Free Printable Banquet Checklist</h4>
+        <p>A week-by-week planning checklist for team moms, coaches and booster clubs.</p>
+        <a href="/checklist/" class="card-link">Get the Checklist →</a>
+      </div>
+      <div class="card">
+        <div class="card-icon">🏆</div>
+        <h4>Senior Gifts That Teams Can Actually Afford</h4>
+        <p>Group gift ideas that fit a real team budget.</p>
+        <a href="/blog/senior-gifts-teams-can-afford/" class="card-link">Read Article →</a>
+      </div>
+    </div>
+  </div>
+</MainLayout>
