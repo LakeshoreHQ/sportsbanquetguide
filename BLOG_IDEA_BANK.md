@@ -11,7 +11,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Senior gifts that teams can actually afford - published 2026-09-09
 - [x] How to fund a banquet on a booster-club budget - published 2026-09-10
 - [x] Banquet thank-you notes - coaches, volunteers, and sponsors - published 2026-09-11
-- [ ] The sports banquet playlist - music for dinner, awards, and dancing
+- [x] The sports banquet playlist - music for dinner, awards, and dancing - published 2026-09-12
 - [ ] Banquet raffles and silent auctions that raise real money
 - [ ] Dietary restrictions at team banquets - a host's cheat sheet
 - [ ] What to wear to a sports banquet (athletes and parents)
