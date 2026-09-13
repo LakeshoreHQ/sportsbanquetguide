@@ -12,7 +12,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] How to fund a banquet on a booster-club budget - published 2026-09-10
 - [x] Banquet thank-you notes - coaches, volunteers, and sponsors - published 2026-09-11
 - [x] The sports banquet playlist - music for dinner, awards, and dancing - published 2026-09-12
-- [ ] Banquet raffles and silent auctions that raise real money
+- [x] Banquet raffles and silent auctions that raise real money - published 2026-09-13
 - [ ] Dietary restrictions at team banquets - a host's cheat sheet
 - [ ] What to wear to a sports banquet (athletes and parents)
 - [ ] First-time banquet committee? 10 mistakes to avoid
