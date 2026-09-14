@@ -36,7 +36,7 @@ export const canDriveStates: CanDriveState[] = [
     metaDescription:
       'Michigan pays 10¢ per can — the highest flat deposit rate in the country. Here is the math, where to redeem, and how a youth sports team turns one weekend into a $500+ fundraiser.',
     whyItWorks:
-      'Michigan is the best can-drive state in the United States, full stop. The deposit has been 10 cents since 1976, it covers every beer and soda container, and Michiganders are conditioned to save them. That means the containers are already sitting in garages, and a neighborhood blanket on a Friday night meets a state that actually redeems.',
+      'Michigan is the best can-drive state in the United States, full stop. The deposit has been 10 cents since 1976, it covers every beer and soda container, and Michiganders are conditioned to save them. That means the containers are already sitting in garages, and Michigan households are conditioned to hand them over.',
     redemption: [
       'Michigan has no state-run redemption center network. You return containers to any retailer that sells that type of beverage — and retailers who sell it are required to take it back.',
       'Big chains (Meijer, Kroger, Walmart, Sam\'s Club) run reverse vending machines that count and print a voucher you cash at the register. They are the fastest way to turn a sorted haul into money.',
@@ -61,7 +61,7 @@ export const canDriveStates: CanDriveState[] = [
     headline: 'Can Drive Fundraiser in Oregon: How to Raise $500 in a Weekend',
     metaTitle: 'Can Drive Fundraiser in Oregon: Raise $500 in a Weekend',
     metaDescription:
-      'Oregon pays 10¢ per container and redeems 87% of them through BottleDrop. Here is how an Oregon team turns a weekend of bag drops into a $500+ fundraiser.',
+      'Oregon pays 10¢ per container and redeems 87% of them through BottleDrop. Here is how an Oregon team turns a single weekend into a $500+ fundraiser.',
     whyItWorks:
       'Oregon invented the bottle bill in 1971 and now runs the widest container list in the country — water, juice, coffee, tea, and kombucha all carry a deposit. At 10 cents each and an 87% return rate, containers are the most reliably available "raw material" of any state, and the BottleDrop system was practically designed for group fundraising.',
     redemption: [
@@ -74,7 +74,7 @@ export const canDriveStates: CanDriveState[] = [
     programBlurb:
       'Bag it at home, tag it, drop it. BottleDrop counts the containers and credits the haul — and BottleDrop Give sends it directly to your team or school account.',
     teamNote:
-      'Oregon team moms often find that BottleDrop Give is the entire fundraiser: the bag drop does the asking, the account does the counting, and the money lands with a receipt.',
+      'Oregon team moms often find that BottleDrop Give is the entire fundraiser: the account does the counting, and the money lands with a receipt.',
     bestFor: ['BottleDrop Give accounts', 'Schools & PTAs', 'Youth soccer & track'],
   },
   {
@@ -95,7 +95,7 @@ export const canDriveStates: CanDriveState[] = [
       'Connecticut returns by the container or by the bag. You can redeem at any retailer that sells the beverage, at reverse vending machines in grocery stores, or at independent redemption centers that count bulk loads.',
       'The state\'s bottle bill expanded in 2024 to cover water, tea, hard cider, and coffee in addition to beer and soda — so the container pool is wider than most families realize when they start saving.',
       'Connecticut has been actively cracking down on cross-border deposit fraud. Containers must have been purchased in Connecticut, and out-of-state loads are increasingly refused or reported at redemption points.',
-      'Practically, that means a CT can drive should collect from Connecticut households only. A local neighborhood blanket does that naturally — and it protects your team from a load getting rejected after all the work.',
+      'Practically, that means a CT can drive should collect from Connecticut households only. Keeping the drive local does that naturally — and it protects your team from a load getting rejected after all the work.',
     ],
     programName: 'In-store reverse vending + redemption centers',
     programBlurb:
@@ -144,7 +144,7 @@ export const canDriveStates: CanDriveState[] = [
     metaDescription:
       'New York pays 5¢ per container and 2,000 cans = $100. Here is how NY teams run a weekend can drive, where to redeem, and what pending legislation could change.',
     whyItWorks:
-      'New York pays a 5¢ deposit on beer, soda, water, and wine coolers — which means 2,000 containers to hit $100, and 10,000 to hit $500. That sounds like a lot until you price the volume: a single large trash bag holds 200–300 containers. Three full bags is roughly $35–45, and a neighborhood blanket fills a garage. New York also has one of the most active container-collecting cultures in the country, so the habit is already established in donors\' homes.',
+      'New York pays a 5¢ deposit on beer, soda, water, and wine coolers — which means 2,000 containers to hit $100, and 10,000 to hit $500. That sounds like a lot until you price the volume: a single large trash bag holds 200–300 containers. Three full bags is roughly $35–45. New York also has one of the most active container-collecting cultures in the country, so the habit is already established in donors\' homes.',
     redemption: [
       'New York redeems at any retailer that sells the beverage, at in-store reverse vending machines, and at independent redemption centers that take bulk loads — the fastest route for a large drive.',
       'Retailers must accept returns of the container types they sell, but they can cap how many they take per person per day, which is why a big haul usually goes to a redemption center instead of the corner store.',
@@ -155,7 +155,7 @@ export const canDriveStates: CanDriveState[] = [
     programBlurb:
       'No state-run bag system. Bulk loads go to independent redemption centers; smaller batches go through grocery store reverse vending machines.',
     teamNote:
-      'The pitch to a New York donor is simple and true: 2,000 cans pays $100, and the bag goes on the porch either way. Volume is the whole game.',
+      'The pitch to a New York donor is simple and true: 2,000 containers pays $100, and the deposit is money they were never going to claim anyway. Volume is the whole game.',
     bestFor: ['Team moms', 'Youth sports', 'Neighborhood drives'],
   },
   {
@@ -209,7 +209,7 @@ export const canDriveStates: CanDriveState[] = [
     programBlurb:
       'Standard New England setup — grocery reverse vending for everyday volumes, redemption centers for the bulk load at the end of a drive.',
     teamNote:
-      'Massachusetts is the "nobody else is doing it" state: the deposits are already paid, half are never claimed, and a weekend of neighborhood bags collects what the state left on the table.',
+      'Massachusetts is the "nobody else is doing it" state: the deposits are already paid, half are never claimed, and a single weekend collects what the state left on the table.',
     bestFor: ['Booster clubs', 'Youth hockey & soccer', 'Schools'],
   },
   {
@@ -229,14 +229,14 @@ export const canDriveStates: CanDriveState[] = [
     redemption: [
       'Vermont redeems through in-store returns and a network of redemption centers, which is where a bulk haul from a weekend drive should go.',
       'The standard deposit is 5¢, with 15¢ on liquor bottles — and the expanded container list has been pulling in more non-carbonated beverages in recent years, so expect water and juice bottles in the mix.',
-      'Small state, short distances: routes are compact, which means a single car can blank a whole neighborhood and be back in under an hour.',
-      'Because Vermont communities are tight, a well-run drive with a clear thank-you card can become an annual fixture — the same streets, the same donors, every season.',
+      'Small state, short distances: nothing worth redeeming is far away, so travel time never eats into the haul.',
+      'Because Vermont communities are tight, a well-run drive can become an annual fixture that the same neighborhoods count on every season.',
     ],
     programName: 'In-store returns + redemption centers',
     programBlurb:
       'Compact state, short routes, dependable redemption. Liquor bottles at 15¢ are the highest-value item in the load.',
     teamNote:
-      'Vermont drives work best as a neighborhood fixture: the same five streets, the same weekend every season, and a thank-you card that locks in next year\'s haul.',
+      'Vermont drives work best as an annual neighborhood fixture: the same weekend every season, and neighbors who count on it.',
     bestFor: ['Small-town teams', 'Youth leagues', 'Repeat annual drives'],
   },
   {
@@ -252,18 +252,18 @@ export const canDriveStates: CanDriveState[] = [
     metaDescription:
       'Iowa\'s bottle bill pays 5¢ and requires retailers to take returns. Here is how an Iowa sports team runs a weekend can drive and where to redeem the haul.',
     whyItWorks:
-      'Iowa has required retailers to accept returns of the containers they sell since 1979, which means redemption is genuinely convenient — a real advantage when you are collecting thousands of containers. The state redeems about 61%, so a solid share of deposits is still unclaimed. In a rural state where teams travel in packs and communities are tight, a blanket-a-neighborhood drive is both quick and expected.',
+      'Iowa has required retailers to accept returns of the containers they sell since 1979, which means redemption is genuinely convenient — a real advantage when you are collecting thousands of containers. The state redeems about 61%, so a solid share of deposits is still unclaimed. In a rural state where teams travel in packs and communities are tight, a concentrated local drive is both quick and expected.',
     redemption: [
       'Iowa law requires retailers to accept empty containers of the types they sell, subject to limits — so store-level returns are always an option for smaller batches.',
       'Redemption centers handle bulk loads and are the right destination at the end of a drive. They count the haul and pay out immediately.',
       'The covered list is beer, soda, water, and wine coolers. Keep non-covered containers out of the load so the count is clean.',
-      'Iowa\'s rural geography works in your favour: population is concentrated in towns, so a small number of streets produces a large share of the haul.',
+      'Iowa\'s rural geography works in your favour: population is concentrated in towns, so a compact local effort reaches a large share of the available deposit money.',
     ],
     programName: 'Retailer returns (required) + redemption centers',
     programBlurb:
       'Retailers must take back what they sell, and redemption centers handle the bulk. Straightforward, low-friction redemption.',
     teamNote:
-      'For Iowa teams, the harvest is local and dense — a couple of streets per car, all within a few minutes of the school.',
+      'For Iowa teams, the deposit money is local and dense — everything you need is within a few minutes of the school.',
     bestFor: ['Rural teams', 'Booster clubs', 'FFA & school clubs'],
   },
   {
@@ -290,7 +290,7 @@ export const canDriveStates: CanDriveState[] = [
     programBlurb:
       'Widest beverage coverage in the country and a flat 5¢ on every size — but fewer redemption locations, so route planning matters more.',
     teamNote:
-      'On the islands the drive has to be planned around the redemption center, not the other way around. Pick the HI-5 site, then draw the neighborhoods around it.',
+      'On the islands the drive has to be planned around the redemption center, not the other way around. Pick the HI-5 site first, then plan the collection around it.',
     bestFor: ['Island leagues', 'Schools', 'High-volume neighborhood drives'],
   },
 ];

@@ -109,9 +109,9 @@ const schema = {
           <li><strong>A full garage</strong> — 40 large bags — is around <strong>${((10000 * s.depositCents) / 100).toFixed(0)}</strong>, which is how a single weekend reaches banquet money.</li>
         </ul>
         <p>
-          Set the goal before you print a single note. A team targeting $500 knows it needs
-          {cansFor(s.depositCents, 500).toLocaleString()} containers — and can divide that across cars, streets and
-          hours instead of hoping.
+          Set the goal from the units. A team targeting $500 knows it needs
+          {cansFor(s.depositCents, 500).toLocaleString()} containers — and can plan the route around that number
+          instead of hoping.
         </p>
 
         <h2>Where to Redeem in {s.name}</h2>
@@ -130,17 +130,19 @@ const schema = {
           team gets paid for the trip.
         </p>
 
-        <h2>The Weekend Plan</h2>
-        <p>Three hours of team time, spread across two days:</p>
-        <ul>
-          <li><strong>Friday evening — the ask.</strong> Each car takes a handful of streets and drops a collection bag with a three-line note at each house: who you are, what the money funds, and when you'll be back. No knocking, no selling, no interrupting dinner.</li>
-          <li><strong>Saturday morning — the collect.</strong> Same cars, same streets, about an hour. The bags are on the porches, filled overnight on the family's own schedule.</li>
-          <li><strong>Saturday midday — the sort and count.</strong> Separate by container type, log each car's haul on the totals sheet, and pull out anything worth more before you redeem.</li>
-          <li><strong>Saturday afternoon — the redemption.</strong> One trip with the sorted load. In {s.name}, that means {s.programName.split(' (')[0]} at {s.depositLabel} per container.</li>
-        </ul>
+        <h2>What the Team Actually Does</h2>
         <p>
-          The one step teams skip and shouldn't: the totals sheet. Logging each car's count gives you a real number for
-          next season's goal, and it's what turns a one-off drive into a fundraiser your club schedules every year.
+          A can drive asks for a few hours of team time, not a season: containers are collected from local households
+          in {s.name}, sorted, and redeemed in one trip to {s.programName}.
+        </p>
+        <p>
+          The containers are free. What decides the result is whether the households on your route actually set their
+          containers aside for you — a communication job, not a collection job, and the one piece worth getting right
+          before you print anything.
+        </p>
+        <p>
+          And whatever the total, write it down. Knowing your real number is what turns a one-off drive into a
+          fundraiser your club schedules every year.
         </p>
 
         <h2>What to Watch Out For in {s.name}</h2>
@@ -154,10 +156,11 @@ const schema = {
         <div class="product-note">
           <h3>Run the {s.name} Drive as a System</h3>
           <p>
-            The <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank"><strong>Weekend Can Drive Kit</strong></a>
-            gives you the printable pieces — the door-hanger note that does all the asking, route planning and car log
-            sheets, the sorting and totals sheet, a weekend checklist, and the thank-you door cards. Print the pages,
-            add your team name, and run the drive. <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank">See the kit →</a>
+            The <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank"><strong>6-Hour Team Fundraiser Kit</strong></a>
+            gives you the printable system — ready-to-print team communication materials, route and volunteer
+            planning sheets, collection tracking forms, a sorting and totals worksheet, a complete checklist, a
+            Pro-Tips reference card, and the thank-you cards. Print the pages, add your team name, and run the drive.
+            <a href="https://lakeshore-gift.myshopify.com/products/team-fundraiser-kit" target="_blank">See the kit →</a>
           </p>
         </div>
 
