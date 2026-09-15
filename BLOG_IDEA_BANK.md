@@ -14,7 +14,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The sports banquet playlist - music for dinner, awards, and dancing - published 2026-09-12
 - [x] Banquet raffles and silent auctions that raise real money - published 2026-09-13
 - [x] Dietary restrictions at team banquets - a host's cheat sheet - published 2026-09-14
-- [ ] What to wear to a sports banquet (athletes and parents)
+- [x] What to wear to a sports banquet (athletes and parents) - published 2026-09-15
 - [ ] First-time banquet committee? 10 mistakes to avoid
 - [ ] Sports banquet photo booth ideas - backdrops and props by sport
 - [ ] Keepsake table favors - what athletes actually take home
