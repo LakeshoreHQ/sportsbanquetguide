@@ -16,7 +16,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Dietary restrictions at team banquets - a host's cheat sheet - published 2026-09-14
 - [x] What to wear to a sports banquet (athletes and parents) - published 2026-09-15
 - [x] First-time banquet committee? 10 mistakes to avoid - published 2026-09-16
-- [ ] Sports banquet photo booth ideas - backdrops and props by sport
+- [x] Sports banquet photo booth ideas - backdrops and props by sport - published 2026-09-17
 - [ ] Keepsake table favors - what athletes actually take home
 - [ ] End-of-season recognition beyond trophies (cheap ideas that land)
 - [ ] Virtual and hybrid banquets - the playbook for teams that can't gather
