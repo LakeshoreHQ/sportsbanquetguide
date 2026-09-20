@@ -19,4 +19,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Sports banquet photo booth ideas - backdrops and props by sport - published 2026-09-17
 - [x] Keepsake table favors - what athletes actually take home - published 2026-09-18
 - [x] End-of-season recognition beyond trophies (cheap ideas that land) - published 2026-09-19
-- [ ] Virtual and hybrid banquets - the playbook for teams that can't gather
+- [x] Virtual and hybrid banquets - the playbook for teams that can't gather - published 2026-09-20
