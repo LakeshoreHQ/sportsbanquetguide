@@ -20,3 +20,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Keepsake table favors - what athletes actually take home - published 2026-09-18
 - [x] End-of-season recognition beyond trophies (cheap ideas that land) - published 2026-09-19
 - [x] Virtual and hybrid banquets - the playbook for teams that can't gather - published 2026-09-20
+- [x] How to pick the date and time for your sports banquet (and avoid the conflicts that kill attendance) - published 2026-09-21
+
+## Fresh topics bank (invented 2026-09-21 - all originals used)
+
+- [ ] Banquet lighting and ambiance on a budget
+- [ ] Making your sports banquet inclusive for athletes with disabilities and sensory needs
+- [ ] The banquet budget, line by line - what things actually cost
+- [ ] How to get more parent volunteers for the banquet (and keep them)
