@@ -24,7 +24,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 ## Fresh topics bank (invented 2026-09-21 - all originals used)
 
-- [ ] Banquet lighting and ambiance on a budget
+- [x] Banquet lighting and ambiance on a budget - published 2026-09-22
 - [ ] Making your sports banquet inclusive for athletes with disabilities and sensory needs
 - [ ] The banquet budget, line by line - what things actually cost
 - [ ] How to get more parent volunteers for the banquet (and keep them)
