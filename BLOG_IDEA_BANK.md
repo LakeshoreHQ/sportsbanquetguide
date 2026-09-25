@@ -27,4 +27,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Banquet lighting and ambiance on a budget - published 2026-09-22
 - [x] Making your sports banquet inclusive for athletes with disabilities and sensory needs - published 2026-09-23
 - [x] The banquet budget, line by line - what things actually cost - published 2026-09-24
-- [ ] How to get more parent volunteers for the banquet (and keep them)
+- [x] How to get more parent volunteers for the banquet (and keep them) - published 2026-09-25
