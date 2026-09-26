@@ -28,3 +28,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Making your sports banquet inclusive for athletes with disabilities and sensory needs - published 2026-09-23
 - [x] The banquet budget, line by line - what things actually cost - published 2026-09-24
 - [x] How to get more parent volunteers for the banquet (and keep them) - published 2026-09-25
+
+## Fresh topics bank (invented 2026-09-26 - all previous used)
+
+- [x] Sports banquet award citations - how to write something meaningful for every athlete - published 2026-09-26
+- [ ] Youth and middle school sports banquets - how to scale down without losing the spark
+- [ ] RSVP tracking and headcount - how to get an accurate number (and why it matters)
+- [ ] The day-after playbook - rentals, leftovers, and the committee debrief
