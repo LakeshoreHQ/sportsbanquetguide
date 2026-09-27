@@ -32,6 +32,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-09-26 - all previous used)
 
 - [x] Sports banquet award citations - how to write something meaningful for every athlete - published 2026-09-26
-- [ ] Youth and middle school sports banquets - how to scale down without losing the spark
+- [x] Youth and middle school sports banquets - how to scale down without losing the spark - published 2026-09-27
 - [ ] RSVP tracking and headcount - how to get an accurate number (and why it matters)
 - [ ] The day-after playbook - rentals, leftovers, and the committee debrief
