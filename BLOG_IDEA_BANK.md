@@ -33,5 +33,5 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] Sports banquet award citations - how to write something meaningful for every athlete - published 2026-09-26
 - [x] Youth and middle school sports banquets - how to scale down without losing the spark - published 2026-09-27
-- [ ] RSVP tracking and headcount - how to get an accurate number (and why it matters)
+- [x] RSVP tracking and headcount - how to get an accurate number (and why it matters) - published 2026-09-28
 - [ ] The day-after playbook - rentals, leftovers, and the committee debrief
