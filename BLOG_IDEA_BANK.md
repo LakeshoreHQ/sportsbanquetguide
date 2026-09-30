@@ -35,3 +35,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Youth and middle school sports banquets - how to scale down without losing the spark - published 2026-09-27
 - [x] RSVP tracking and headcount - how to get an accurate number (and why it matters) - published 2026-09-28
 - [x] The day-after playbook - rentals, leftovers, and the committee debrief - published 2026-09-29
+
+## Fresh topics bank (invented 2026-09-30 - all previous used)
+
+- [x] Sports banquet photo and video coverage - how to capture the whole night - published 2026-09-30
+- [ ] Alcohol and liability at a school sports banquet - what's allowed
+- [ ] Outdoor, park, and poolside banquets - a weather-proof playbook
+- [ ] The awards ceremony running order - how to pace the night so it never drags
