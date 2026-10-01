@@ -39,6 +39,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-09-30 - all previous used)
 
 - [x] Sports banquet photo and video coverage - how to capture the whole night - published 2026-09-30
-- [ ] Alcohol and liability at a school sports banquet - what's allowed
+- [x] Alcohol and liability at a school sports banquet - what's allowed - published 2026-10-01
 - [ ] Outdoor, park, and poolside banquets - a weather-proof playbook
 - [ ] The awards ceremony running order - how to pace the night so it never drags
