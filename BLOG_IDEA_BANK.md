@@ -41,4 +41,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Sports banquet photo and video coverage - how to capture the whole night - published 2026-09-30
 - [x] Alcohol and liability at a school sports banquet - what's allowed - published 2026-10-01
 - [x] Outdoor, park, and poolside banquets - a weather-proof playbook - published 2026-10-02
-- [ ] The awards ceremony running order - how to pace the night so it never drags
+- [x] The awards ceremony running order - how to pace the night so it never drags - published 2026-10-03
