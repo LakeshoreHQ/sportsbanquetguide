@@ -46,6 +46,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-04 - all previous used)
 
 - [x] Sports banquet room layout & floor plan - how to set up the space - published 2026-10-04
-- [ ] How to sell banquet sponsorships to local businesses - a booster club playbook
+- [x] How to sell banquet sponsorships to local businesses - a booster club playbook - published 2026-10-05
 - [ ] The banquet planning binder - a simple system that keeps everyone on the same page
 - [ ] Banquet place cards, name tags & table numbers - the small details that make it feel special
