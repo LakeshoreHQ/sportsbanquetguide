@@ -48,4 +48,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Sports banquet room layout & floor plan - how to set up the space - published 2026-10-04
 - [x] How to sell banquet sponsorships to local businesses - a booster club playbook - published 2026-10-05
 - [x] The banquet planning binder - a simple system that keeps everyone on the same page - published 2026-10-06
-- [ ] Banquet place cards, name tags & table numbers - the small details that make it feel special
+- [x] Banquet place cards, name tags & table numbers - the small details that make it feel special - published 2026-10-07
