@@ -49,3 +49,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] How to sell banquet sponsorships to local businesses - a booster club playbook - published 2026-10-05
 - [x] The banquet planning binder - a simple system that keeps everyone on the same page - published 2026-10-06
 - [x] Banquet place cards, name tags & table numbers - the small details that make it feel special - published 2026-10-07
+
+## Fresh topics bank (invented 2026-10-08 - all previous used)
+
+- [x] Banquet food service styles - buffet, plated, stations, family-style, drop-off, or food trucks - published 2026-10-08
+- [ ] Getting athletes on the mic - student reflections and thank-you moments that land
+- [ ] Sports banquet icebreakers, table games, and trivia that keep the room engaged
+- [ ] How to run one banquet for your entire athletic department (multi-team banquets)
