@@ -53,6 +53,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-08 - all previous used)
 
 - [x] Banquet food service styles - buffet, plated, stations, family-style, drop-off, or food trucks - published 2026-10-08
-- [ ] Getting athletes on the mic - student reflections and thank-you moments that land
+- [x] Getting athletes on the mic - student reflections and thank-you moments that land - published 2026-10-09
 - [ ] Sports banquet icebreakers, table games, and trivia that keep the room engaged
 - [ ] How to run one banquet for your entire athletic department (multi-team banquets)
