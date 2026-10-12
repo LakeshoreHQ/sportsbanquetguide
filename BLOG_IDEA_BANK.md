@@ -56,3 +56,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Getting athletes on the mic - student reflections and thank-you moments that land - published 2026-10-09
 - [x] Sports banquet icebreakers, table games, and trivia that keep the room engaged - published 2026-10-10
 - [x] How to run one banquet for your entire athletic department (multi-team banquets) - published 2026-10-11
+
+## Fresh topics bank (invented 2026-10-12 - all previous used)
+
+- [x] Ordering trophies, medals & awards - lead times, engraving, quantity math, and real prices - published 2026-10-12
+- [ ] Music and video copyright at your sports banquet - what you can legally play and post
+- [ ] Banquet etiquette for parents and guests - what to expect and how to behave
+- [ ] Handling no-shows, last-minute changes, and weather surprises at your banquet
