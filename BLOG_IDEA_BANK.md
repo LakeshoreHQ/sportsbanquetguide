@@ -60,6 +60,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-12 - all previous used)
 
 - [x] Ordering trophies, medals & awards - lead times, engraving, quantity math, and real prices - published 2026-10-12
-- [ ] Music and video copyright at your sports banquet - what you can legally play and post
+- [x] Music and video copyright at your sports banquet - what you can legally play and post - published 2026-10-13
 - [ ] Banquet etiquette for parents and guests - what to expect and how to behave
 - [ ] Handling no-shows, last-minute changes, and weather surprises at your banquet
