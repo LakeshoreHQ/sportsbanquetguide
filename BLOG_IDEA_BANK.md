@@ -62,4 +62,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Ordering trophies, medals & awards - lead times, engraving, quantity math, and real prices - published 2026-10-12
 - [x] Music and video copyright at your sports banquet - what you can legally play and post - published 2026-10-13
 - [x] Banquet etiquette for parents and guests - what to expect and how to behave - published 2026-10-14
-- [ ] Handling no-shows, last-minute changes, and weather surprises at your banquet
+- [x] Handling no-shows, last-minute changes, and weather surprises at your banquet - published 2026-10-15
