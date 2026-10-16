@@ -63,3 +63,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Music and video copyright at your sports banquet - what you can legally play and post - published 2026-10-13
 - [x] Banquet etiquette for parents and guests - what to expect and how to behave - published 2026-10-14
 - [x] Handling no-shows, last-minute changes, and weather surprises at your banquet - published 2026-10-15
+
+## Fresh topics bank (invented 2026-10-16 - all previous used)
+
+- [x] Banquet contracts, deposits, and gratuities - what to sign and what to tip - published 2026-10-16
+- [ ] The banquet check-in desk and welcome table - the first 15 minutes that set the tone
+- [ ] Sports banquet tickets, cash handling, and the money table - how to sell and track tickets
+- [ ] Planning your banquet around playoff and championship schedules - how to stay flexible when the season runs long
