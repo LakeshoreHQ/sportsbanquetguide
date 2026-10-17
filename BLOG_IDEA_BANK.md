@@ -67,6 +67,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-16 - all previous used)
 
 - [x] Banquet contracts, deposits, and gratuities - what to sign and what to tip - published 2026-10-16
-- [ ] The banquet check-in desk and welcome table - the first 15 minutes that set the tone
+- [x] The banquet check-in desk and welcome table - the first 15 minutes that set the tone - published 2026-10-17
 - [ ] Sports banquet tickets, cash handling, and the money table - how to sell and track tickets
 - [ ] Planning your banquet around playoff and championship schedules - how to stay flexible when the season runs long
