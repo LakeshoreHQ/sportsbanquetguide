@@ -68,5 +68,5 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] Banquet contracts, deposits, and gratuities - what to sign and what to tip - published 2026-10-16
 - [x] The banquet check-in desk and welcome table - the first 15 minutes that set the tone - published 2026-10-17
-- [ ] Sports banquet tickets, cash handling, and the money table - how to sell and track tickets
+- [x] Sports banquet tickets, cash handling, and the money table - how to sell and track tickets - published 2026-10-18
 - [ ] Planning your banquet around playoff and championship schedules - how to stay flexible when the season runs long
