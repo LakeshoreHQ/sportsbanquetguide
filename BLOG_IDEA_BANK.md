@@ -70,3 +70,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The banquet check-in desk and welcome table - the first 15 minutes that set the tone - published 2026-10-17
 - [x] Sports banquet tickets, cash handling, and the money table - how to sell and track tickets - published 2026-10-18
 - [x] Planning your banquet around playoff and championship schedules - how to stay flexible when the season runs long - published 2026-10-19
+
+## Fresh topics bank (invented 2026-10-20 - all previous used)
+
+- [x] Coach gifts from the team - what coaches actually keep (and what to skip) - published 2026-10-20
+- [ ] Banquet signage, banners, and printed wayfinding - what to order and where
+- [ ] A/V at the banquet - microphones, projectors, and sound that actually work
+- [ ] Planning a banquet for a team that lost the championship - tone, framing, and what to say
+- [ ] Running a banquet committee when people disagree - how to make decisions without a fight
