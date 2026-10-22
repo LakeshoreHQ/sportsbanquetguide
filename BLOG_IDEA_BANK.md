@@ -75,6 +75,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] Coach gifts from the team - what coaches actually keep (and what to skip) - published 2026-10-20
 - [x] Banquet signage, banners, and printed wayfinding - what to order and where - published 2026-10-21
-- [ ] A/V at the banquet - microphones, projectors, and sound that actually work
+- [x] A/V at the banquet - microphones, projectors, and sound that actually work - published 2026-10-22
 - [ ] Planning a banquet for a team that lost the championship - tone, framing, and what to say
 - [ ] Running a banquet committee when people disagree - how to make decisions without a fight
