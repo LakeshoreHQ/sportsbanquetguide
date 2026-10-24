@@ -77,4 +77,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Banquet signage, banners, and printed wayfinding - what to order and where - published 2026-10-21
 - [x] A/V at the banquet - microphones, projectors, and sound that actually work - published 2026-10-22
 - [x] Planning a banquet for a team that lost the championship - tone, framing, and what to say - published 2026-10-23
-- [ ] Running a banquet committee when people disagree - how to make decisions without a fight
+- [x] Running a banquet committee when people disagree - how to make decisions without a fight - published 2026-10-24
