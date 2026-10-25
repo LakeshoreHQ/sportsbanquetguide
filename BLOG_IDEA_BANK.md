@@ -78,3 +78,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] A/V at the banquet - microphones, projectors, and sound that actually work - published 2026-10-22
 - [x] Planning a banquet for a team that lost the championship - tone, framing, and what to say - published 2026-10-23
 - [x] Running a banquet committee when people disagree - how to make decisions without a fight - published 2026-10-24
+
+## Fresh topics bank (invented 2026-10-25 - all previous used)
+
+- [x] School gym and cafeteria banquets - making a plain space feel special - published 2026-10-25
+- [ ] Sports banquet dessert tables and team cakes - what to serve and how much
+- [ ] Night-of volunteer roles and run sheet - who does what on the day
+- [ ] Keeping banquet costs down when the school charges facility and custodial fees
+
