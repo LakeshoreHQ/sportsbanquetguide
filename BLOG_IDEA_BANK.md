@@ -82,7 +82,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-25 - all previous used)
 
 - [x] School gym and cafeteria banquets - making a plain space feel special - published 2026-10-25
-- [ ] Sports banquet dessert tables and team cakes - what to serve and how much
+- [x] Sports banquet dessert tables and team cakes - what to serve and how much - published 2026-10-26
 - [ ] Night-of volunteer roles and run sheet - who does what on the day
 - [ ] Keeping banquet costs down when the school charges facility and custodial fees
 
