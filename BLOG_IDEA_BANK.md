@@ -83,6 +83,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] School gym and cafeteria banquets - making a plain space feel special - published 2026-10-25
 - [x] Sports banquet dessert tables and team cakes - what to serve and how much - published 2026-10-26
-- [ ] Night-of volunteer roles and run sheet - who does what on the day
+- [x] Night-of volunteer roles and run sheet - who does what on the day - published 2026-10-27
 - [ ] Keeping banquet costs down when the school charges facility and custodial fees
 
