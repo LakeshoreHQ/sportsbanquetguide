@@ -86,3 +86,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Night-of volunteer roles and run sheet - who does what on the day - published 2026-10-27
 - [x] Keeping banquet costs down when the school charges facility and custodial fees - published 2026-10-28
 
+## Fresh topics bank (invented 2026-10-29 - all previous used)
+
+- [x] When awards night gets awkward - handling snubs, hurt feelings, and parent complaints - published 2026-10-29
+- [ ] Banquet swag and spirit wear - what to order, minimums, and what families actually wear
+- [ ] Getting local press coverage for your sports banquet - photos, press releases, and the school newsletter
+- [ ] The plus-one problem - guest lists, capacity limits, and who gets invited to the banquet
+
