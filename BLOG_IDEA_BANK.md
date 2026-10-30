@@ -89,7 +89,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-10-29 - all previous used)
 
 - [x] When awards night gets awkward - handling snubs, hurt feelings, and parent complaints - published 2026-10-29
-- [ ] Banquet swag and spirit wear - what to order, minimums, and what families actually wear
+- [x] Banquet swag and spirit wear - what to order, minimums, and what families actually wear - published 2026-10-30
 - [ ] Getting local press coverage for your sports banquet - photos, press releases, and the school newsletter
 - [ ] The plus-one problem - guest lists, capacity limits, and who gets invited to the banquet
 
