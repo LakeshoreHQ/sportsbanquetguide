@@ -96,7 +96,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-11-02 - all previous used)
 
 - [x] Club and travel team banquets - planning an end-of-season celebration without a school behind you - published 2026-11-02
-- [ ] Banquet vendor tips and drop-off catering - how to order, when to confirm, and how much to tip
+- [x] Banquet vendor tips and drop-off catering - how to order, when to confirm, and how much to tip - published 2026-11-03
 - [ ] Coach and volunteer burnout at the end of the season - sharing the load before the banquet
 - [ ] What to do with the banquet leftovers, decor, and equipment after the season ends
 - [ ] The 6-week winter sports banquet countdown - a January planning calendar
