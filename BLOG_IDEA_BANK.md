@@ -98,6 +98,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Club and travel team banquets - planning an end-of-season celebration without a school behind you - published 2026-11-02
 - [x] Banquet vendor tips and drop-off catering - how to order, when to confirm, and how much to tip - published 2026-11-03
 - [x] Coach and volunteer burnout at the end of the season - sharing the load before the banquet - published 2026-11-04
-- [ ] What to do with the banquet leftovers, decor, and equipment after the season ends
-- [ ] The 6-week winter sports banquet countdown - a January planning calendar
+- [x] What to do with the banquet leftovers, decor, and equipment after the season ends - covered by existing post day-after-playbook (published 2026-09-29) - skipped 2026-11-05
+- [x] The 6-week winter sports banquet countdown - a January planning calendar - published 2026-11-05
 
