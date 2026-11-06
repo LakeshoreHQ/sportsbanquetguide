@@ -101,3 +101,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] What to do with the banquet leftovers, decor, and equipment after the season ends - covered by existing post day-after-playbook (published 2026-09-29) - skipped 2026-11-05
 - [x] The 6-week winter sports banquet countdown - a January planning calendar - published 2026-11-05
 
+## Fresh topics bank (invented 2026-11-06 - all previous used)
+
+- [x] Senior photo walls, memory tables & tribute displays - how to build one families love - published 2026-11-06
+- [ ] How many awards should you give? Balancing recognition across grades and skill levels
+- [ ] The 90-minute school-night banquet format - honoring everyone before 8:30 PM
+- [ ] Planning a banquet for a brand-new program or first-year team
+
+
