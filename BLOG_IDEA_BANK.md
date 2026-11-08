@@ -105,7 +105,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] Senior photo walls, memory tables & tribute displays - how to build one families love - published 2026-11-06
 - [x] How many awards should you give? Balancing recognition across grades and skill levels - published 2026-11-07
-- [ ] The 90-minute school-night banquet format - honoring everyone before 8:30 PM
+- [x] The 90-minute school-night banquet format - honoring everyone before 8:30 PM - published 2026-11-08
 - [ ] Planning a banquet for a brand-new program or first-year team
 
 
