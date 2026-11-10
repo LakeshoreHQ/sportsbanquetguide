@@ -108,4 +108,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The 90-minute school-night banquet format - honoring everyone before 8:30 PM - published 2026-11-08
 - [x] Planning a banquet for a brand-new program or first-year team - published 2026-11-09
 
+## Fresh topics bank (invented 2026-11-10 - all previous used)
+
+- [x] Splitting the cost - what families pay vs. what the booster club covers - published 2026-11-10
+- [ ] Banquet photo consent and social media rules - what you can post and when to ask
+- [ ] The two-week crash banquet plan - when the committee starts late
+- [ ] Coach turnover and banquets - honoring a departing coach without making it weird
+
 
