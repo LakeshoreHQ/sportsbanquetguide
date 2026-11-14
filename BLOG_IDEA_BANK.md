@@ -115,4 +115,11 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The two-week crash banquet plan - when the committee starts late - published 2026-11-12
 - [x] Coach turnover and banquets - honoring a departing coach without making it weird - published 2026-11-13
 
+## Fresh topics bank (invented 2026-11-14 - all previous used)
+
+- [x] The banquet memory book - turning the season into a keepsake families keep - published 2026-11-14
+- [ ] Co-op and combined teams - planning one banquet when athletes come from different schools
+- [ ] Alumni and college-player video messages for the banquet
+- [ ] Banquet insurance, permission slips, and waivers - covering the what-ifs
+
 
