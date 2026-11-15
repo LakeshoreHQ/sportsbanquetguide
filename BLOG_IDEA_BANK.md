@@ -118,7 +118,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-11-14 - all previous used)
 
 - [x] The banquet memory book - turning the season into a keepsake families keep - published 2026-11-14
-- [ ] Co-op and combined teams - planning one banquet when athletes come from different schools
+- [x] Co-op and combined teams - planning one banquet when athletes come from different schools - published 2026-11-15
 - [ ] Alumni and college-player video messages for the banquet
 - [ ] Banquet insurance, permission slips, and waivers - covering the what-ifs
 
