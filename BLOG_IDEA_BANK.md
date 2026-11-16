@@ -119,7 +119,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 
 - [x] The banquet memory book - turning the season into a keepsake families keep - published 2026-11-14
 - [x] Co-op and combined teams - planning one banquet when athletes come from different schools - published 2026-11-15
-- [ ] Alumni and college-player video messages for the banquet
+- [x] Alumni and college-player video messages for the banquet - published 2026-11-16
 - [ ] Banquet insurance, permission slips, and waivers - covering the what-ifs
 
 
