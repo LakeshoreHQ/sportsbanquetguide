@@ -125,7 +125,7 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-11-18 - all previous used)
 
 - [x] The potluck banquet - how to organize a covered-dish team dinner that actually feeds everyone - published 2026-11-18
-- [ ] Making JV and freshman athletes feel as honored as varsity
+- [x] Making JV and freshman athletes feel as honored as varsity - published 2026-11-19
 - [ ] The banquet communication timeline - emails, texts, and reminders that actually get replies
 - [ ] The venue walkthrough - the 30-minute site visit checklist before you sign
 
