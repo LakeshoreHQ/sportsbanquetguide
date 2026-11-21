@@ -127,6 +127,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The potluck banquet - how to organize a covered-dish team dinner that actually feeds everyone - published 2026-11-18
 - [x] Making JV and freshman athletes feel as honored as varsity - published 2026-11-19
 - [x] The banquet communication timeline - emails, texts, and reminders that actually get replies - published 2026-11-20
-- [ ] The venue walkthrough - the 30-minute site visit checklist before you sign
+- [x] The venue walkthrough - the 30-minute site visit checklist before you sign - published 2026-11-21
 
 
