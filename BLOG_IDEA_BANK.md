@@ -130,3 +130,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] The venue walkthrough - the 30-minute site visit checklist before you sign - published 2026-11-21
 
 
+
+## Fresh topics bank (invented 2026-11-22 - all previous used)
+
+- [x] Honoring trainers, managers & stat keepers - the people behind the team - published 2026-11-22
+- [ ] Banquet seating for split households and custody schedules - who sits with whom
+- [ ] When the school wants to cancel, merge, or move your banquet - negotiating with the AD
+- [ ] The 10-minute banquet opening - how to start the night so people put their phones down
