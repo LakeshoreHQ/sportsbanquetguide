@@ -134,6 +134,6 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 ## Fresh topics bank (invented 2026-11-22 - all previous used)
 
 - [x] Honoring trainers, managers & stat keepers - the people behind the team - published 2026-11-22
-- [ ] Banquet seating for split households and custody schedules - who sits with whom
+- [x] Banquet seating for split households and custody schedules - who sits with whom - published 2026-11-23
 - [ ] When the school wants to cancel, merge, or move your banquet - negotiating with the AD
 - [ ] The 10-minute banquet opening - how to start the night so people put their phones down
