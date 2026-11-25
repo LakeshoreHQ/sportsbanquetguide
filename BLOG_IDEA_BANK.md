@@ -136,4 +136,4 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Honoring trainers, managers & stat keepers - the people behind the team - published 2026-11-22
 - [x] Banquet seating for split households and custody schedules - who sits with whom - published 2026-11-23
 - [x] When the school wants to cancel, merge, or move your banquet - negotiating with the AD - published 2026-11-24
-- [ ] The 10-minute banquet opening - how to start the night so people put their phones down
+- [x] The 10-minute banquet opening - how to start the night so people put their phones down - published 2026-11-25
