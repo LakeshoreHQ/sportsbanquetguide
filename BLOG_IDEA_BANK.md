@@ -137,3 +137,10 @@ Pick the FIRST unused topic (unchecked `[ ]`) each night, write the post, then m
 - [x] Banquet seating for split households and custody schedules - who sits with whom - published 2026-11-23
 - [x] When the school wants to cancel, merge, or move your banquet - negotiating with the AD - published 2026-11-24
 - [x] The 10-minute banquet opening - how to start the night so people put their phones down - published 2026-11-25
+
+## Fresh topics bank (invented 2026-11-26 - all previous used)
+
+- [x] How to plan a hockey banquet - timing around playoffs, rink vs hall, senior puck traditions - published 2026-11-26
+- [ ] Food quantity math - exactly how much to buy per athlete and per guest
+- [ ] What to borrow or rent instead of buy for a banquet
+- [ ] Baseball and softball season-end banquets - rainouts, senior day, and outdoor venues
